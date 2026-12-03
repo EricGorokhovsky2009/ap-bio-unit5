@@ -1,0 +1,1119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heredity Study Pack</title>
+<style>:root{--bg:#d9d6cf;--paper:#fff}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1d1d1f}}:root[data-theme="dark"]{--bg:#1d1d1f}
+@page{size:letter;margin:0.38in}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;font-size:9.75pt;line-height:1.3;color:#000;background:#fff}
+.page{height:10.2in;width:7.74in;page-break-after:always;overflow:hidden;display:flex;flex-direction:column;gap:6px}
+.page:last-child{page-break-after:auto}
+.hd{display:flex;align-items:stretch;border:2px solid #000;border-radius:8px;overflow:hidden;flex:none}
+.hd .n{background:#000;color:#fff;font:700 22pt Georgia,serif;padding:2px 14px;display:flex;align-items:center}
+.hd .t{padding:4px 10px;flex:1}
+.hd h1{font:700 15pt Georgia,serif;margin:0}
+.hd .q{font-size:9pt;font-style:italic}
+.hd .tag{border-left:2px solid #000;padding:4px 8px;font-size:7.6pt;display:flex;align-items:center;max-width:1.7in;background:#eee}
+.row{display:flex;gap:6px}
+.row>*{flex:1;min-width:0}
+.box{border:1.4px solid #000;border-radius:7px;padding:5px 8px;position:relative}
+.box.g{background:#efefef}
+.box.k{background:#000;color:#fff}
+.box.d{border-style:dashed}
+h2{font:700 10.6pt Georgia,serif;margin:0 0 3px;display:flex;align-items:center;gap:6px}
+h2 .b{background:#000;color:#fff;border-radius:50%;width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;font:700 8.5pt Arial;flex:none}
+.box.k h2 .b{background:#fff;color:#000}
+h3{font:700 9.2pt "Avenir Next",Arial;margin:4px 0 1px;text-transform:uppercase;letter-spacing:.04em}
+p{margin:2px 0}
+ul,ol{margin:2px 0;padding-left:15px}
+li{margin:1px 0}
+b,strong{font-weight:700}
+.big{font-size:11pt;font-weight:700}
+.sm{font-size:8.2pt}
+.xs{font-size:7.4pt}
+.c{text-align:center}
+.say{border-left:4px solid #000;padding:2px 7px;margin:3px 0;font-style:italic;background:#f3f3f3}
+.box.k .say{background:#222;border-color:#fff}
+.trap{border:1.4px solid #000;border-radius:5px;padding:2px 6px;margin:3px 0;background:repeating-linear-gradient(135deg,#fff 0 6px,#e9e9e9 6px 8px)}
+.trap:before{content:"TRAP  ";font-weight:800;letter-spacing:.05em}
+.tip:before{content:"SHORTCUT  ";font-weight:800;letter-spacing:.05em}
+.tip{border:1.4px solid #000;border-radius:5px;padding:2px 6px;margin:3px 0;background:#f3f3f3}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #000;padding:2px 4px;text-align:center;font-size:8.6pt}
+th{background:#ddd;font-weight:700}
+table.l td{text-align:left}
+table.pun{width:auto;margin:2px auto}
+table.pun td,table.pun th{width:34px;height:24px;font-weight:600;font-size:9pt}
+table.pun th{background:#000;color:#fff}
+table.pun td.x{background:#fff;border:none}
+td.s1{background:#fff}td.s2{background:#cfcfcf}td.s3{background:repeating-linear-gradient(45deg,#fff 0 3px,#bbb 3px 5px)}td.s4{background:#000;color:#fff}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:"Avenir Next",Arial,sans-serif}
+.m{fill:#111;stroke:#111;stroke-width:1}
+.p{fill:#fff;stroke:#111;stroke-width:1.4}
+.cell{fill:#fafafa;stroke:#000;stroke-width:1.6}
+.ln{stroke:#000;stroke-width:1.5;fill:none}
+.dash{stroke:#000;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.kbd{display:inline-block;border:1.2px solid #000;border-radius:4px;padding:0 4px;font-weight:700;background:#fff;color:#000}
+.fr{font-family:Georgia,serif;font-size:11pt;font-weight:700}
+.ans{border-top:1.4px dashed #000;margin-top:3px;padding-top:2px;font-size:7.8pt}
+.cols2{columns:2;column-gap:12px}
+.foot{font-size:7pt;text-align:right;margin-top:auto;color:#333;flex:none}
+
+.easy{font-size:11.2pt;line-height:1.3}.easy h2{font-size:12pt}.easy .hd h1{font-size:17pt}.easy .hd .q{font-size:10.5pt}.easy .card{border:1.6px solid #000;border-radius:9px;padding:5px 8px;flex:1;min-width:0}.easy .card p{margin:2px 0}.easy .w{font-weight:800;text-decoration:underline}.easy .sm{font-size:9.6pt}.easy table.pun td,.easy table.pun th{width:40px;height:30px;font-size:11pt}.easy td,.easy th{font-size:10pt}.easy .num{display:inline-flex;background:#000;color:#fff;border-radius:50%;width:20px;height:20px;align-items:center;justify-content:center;font-weight:800;font-size:10pt;margin-right:4px}.op{font-size:9.1pt;line-height:1.27}.op .page{gap:5px}.op .box{padding:4px 7px}.op h2{font-size:9.8pt;margin-bottom:2px}.op td,.op th{font-size:7.8pt;padding:1px 3px}.op .col{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}.op table.pun td,.op table.pun th{width:28px;height:19px;font-size:8pt}.op p{margin:1.5px 0}.op li{margin:.5px 0}.op .say{margin:2px 0}
+@media screen{html,body{background:var(--bg)}body{padding:16px 0}.top{font:700 15px/1.4 Georgia,serif;text-align:center;color:#888;margin:0 16px 12px}.page{background:var(--paper);margin:0 auto 18px;padding:0.3in;width:8.34in;height:10.8in;box-shadow:0 2px 14px rgba(0,0,0,.25);border-radius:4px}}
+@media print{.top{display:none}}
+</style><script>// tiny SVG helpers (black/white: maternal = solid, paternal = outline)
+function ctd(cx,cy,len,ang,cls,tip,w){w=w||6;let s=`<g transform="translate(${cx},${cy}) rotate(${ang})"><rect x="${-w/2}" y="${-len/2}" width="${w}" height="${len}" rx="${w/2}" class="${cls}"/>`;
+ if(tip)s+=`<rect x="${-w/2}" y="${-len/2}" width="${w}" height="${len*0.32}" rx="${w/2}" class="${tip}"/>`;return s+'</g>';}
+function dup(cx,cy,len,cls,tip){return ctd(cx,cy,len,-13,cls)+ctd(cx,cy,len,13,cls,tip)+`<circle cx="${cx}" cy="${cy}" r="2.6" fill="#888" stroke="#000" stroke-width=".8"/>`;}
+function cell(cx,cy,r,ry){return `<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${ry||r}" class="cell"/>`;}
+function T(x,y,t,sz,w,anchor){return `<text x="${x}" y="${y}" font-size="${sz||9}" font-weight="${w||400}" text-anchor="${anchor||'middle'}">${t}</text>`;}
+function arrow(x1,y1,x2,y2){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/>`;}
+const DEFS=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker>
+<pattern id="hat" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#fff"/><line x1="0" y1="0" x2="0" y2="5" stroke="#000" stroke-width="1.6"/></pattern></defs>`;
+function L(x1,y1,x2,y2,c){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="${c||'ln'}"/>`;}
+// pedigree person: s = 'M' | 'F', f = 0 unaffected, 1 affected, .5 carrier
+function person(x,y,s,f,lab){const r=9;let o='';
+ if(s=='M'){o+=`<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" fill="${f==1?'#000':'#fff'}" stroke="#000" stroke-width="1.6"/>`;if(f==.5)o+=`<rect x="${x-r}" y="${y-r}" width="${r}" height="${2*r}" fill="#000"/>`;}
+ else{o+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${f==1?'#000':'#fff'}" stroke="#000" stroke-width="1.6"/>`;if(f==.5)o+=`<path d="M${x},${y-r} A${r},${r} 0 0 0 ${x},${y+r} Z" fill="#000"/>`;}
+ if(lab)o+=T(x,y+r+10,lab,7.5);return o;}
+// family: parents at (x1,y) & (x2,y); kids array [{x,s,f,lab}] at y+dy
+function fam(x1,x2,y,p1,p2,kids,dy){dy=dy||46;const mx=(x1+x2)/2;let o=L(x1+9,y,x2-9,y);
+ if(kids&&kids.length){const ky=y+dy;o+=L(mx,y,mx,ky-22);const xs=kids.map(k=>k.x);o+=L(Math.min(mx,...xs),ky-22,Math.max(mx,...xs),ky-22);
+  kids.forEach(k=>{o+=L(k.x,ky-22,k.x,ky-9);if(!k.skip)o+=person(k.x,ky,k.s,k.f,k.lab);});}
+ if(p1)o+=person(x1,y,p1.s,p1.f,p1.lab);if(p2)o+=person(x2,y,p2.s,p2.f,p2.lab);return o;}
+function put(id,vb,html){const e=document.getElementById(id);if(!e)return;e.setAttribute('viewBox',vb);e.setAttribute('xmlns','http://www.w3.org/2000/svg');e.innerHTML=DEFS+html;}
+</script></head><body>
+<p class="top">AP Bio Unit 5 Heredity · pages A–D start from zero · pages 1–9 go deeper · one-page summary last</p>
+<div id="wrap"><div class="easy">
+
+<!-- ============ A ============ -->
+<div class="page">
+<div class="hd"><div class="n">A</div><div class="t"><h1>Start here: what is actually going on</h1><div class="q">Six pictures. Everything else in the unit is built from these.</div></div></div>
+
+<div class="row">
+<div class="card"><svg id="a1"></svg><p><span class="num">1</span>A <span class="w">chromosome</span> is one long string of DNA. A <span class="w">gene</span> is one short stretch of it: the instructions for one thing, like flower color.</p></div>
+<div class="card"><svg id="a2"></svg><p><span class="num">2</span>You have <b>two</b> of every chromosome. One came from mom (solid), one from dad (outline). So you have <b>two copies of every gene</b>.</p></div>
+<div class="card"><svg id="a3"></svg><p><span class="num">3</span>The two copies can be different versions. A version is called an <span class="w">allele</span>. We write them as letters: <b>A</b> and <b>a</b>.</p></div>
+</div>
+<div class="row">
+<div class="card" style="flex:1.5"><svg id="a4"></svg><p><span class="num">4</span>The big letter is <b>loud</b> (<span class="w">dominant</span>): one copy is enough to show. The small letter is <b>quiet</b> (<span class="w">recessive</span>): it only shows when there is no big letter. An <b>Aa</b> person hides the quiet one. That person is a <span class="w">carrier</span>.</p></div>
+<div class="card"><svg id="a5"></svg><p><span class="num">5</span>A sperm or egg (<span class="w">gamete</span>) gets only <b>one</b> of the two. For an Aa parent it is a coin flip: half get A, half get a.</p></div>
+</div>
+
+<div class="box g"><b>Four words the test uses:</b> &nbsp; <span class="w">genotype</span> = the letters (Aa). &nbsp; <span class="w">phenotype</span> = what you see (purple). &nbsp; <span class="w">homozygous</span> = two the same (AA or aa). &nbsp; <span class="w">heterozygous</span> = two different (Aa).</div>
+
+<div class="box"><h2><span class="num">6</span>Meiosis = how a body cell (2 of each) makes sperm or eggs (1 of each)</h2><svg id="a6"></svg>
+<div class="row sm" style="margin-top:2px"><div><b>① Copy.</b> Every chromosome is copied. The copy stays attached, making an X shape.</div><div><b>② Pair up and swap.</b> Mom's and dad's versions line up side by side and trade pieces (<span class="w">crossing over</span>).</div><div><b>③ First split: pairs.</b> Mom's goes one way, dad's the other. Now each cell has 1 of each, not 2.</div><div><b>④ Second split: copies.</b> The X's are pulled in half. Result: 4 cells, all different.</div></div></div>
+
+<div class="row">
+<div class="box k"><h2>Why are siblings different?</h2>
+<p><b>1. Swapping</b> (step ②) makes chromosomes that are part mom, part dad.</p>
+<p><b>2. Random line-up</b> (step ③): for each pair it is random which cell gets mom's and which gets dad's. This is <span class="w">independent assortment</span>.</p>
+<p><b>3. Random fertilization:</b> any sperm can meet any egg.</p></div>
+<div class="box"><h2>If you only remember 4 facts</h2>
+<p>• Starts with 2 of each (<b>diploid, 2n</b>), ends with 1 of each (<b>haploid, n</b>).</p>
+<p>• <b>First split separates the pairs. Second split separates the copies.</b></p>
+<p>• If a pair fails to separate (<span class="w">nondisjunction</span>), a gamete gets an extra chromosome. Extra #21 = Down syndrome.</p>
+<p>• <b>Mitosis</b> is the boring one: 1 split, 2 identical cells, for growth.</p></div>
+</div>
+<div class="foot">From zero · A</div>
+</div>
+
+<!-- ============ B ============ -->
+<div class="page">
+<div class="hd"><div class="n">B</div><div class="t"><h1>Predicting the kids</h1><div class="q">A Punnett square is just a table of "which sperm met which egg".</div></div></div>
+
+<div class="row">
+<div class="box" style="flex:1.25"><h2>How to build one (Aa mom × Aa dad)</h2><svg id="b1"></svg></div>
+<div class="box g"><h2>Read it</h2>
+<p><span class="num">1</span>Dad's two possible sperm go on top. Mom's two possible eggs go down the side.</p>
+<p><span class="num">2</span>Each box = one from the top + one from the side. That is one possible kid.</p>
+<p><span class="num">3</span>Each box is a <b>1 in 4 chance</b>.</p>
+<p><span class="num">4</span>Any box with a big <b>A</b> shows the loud trait.</p>
+<p class="big">3 purple : 1 white</p>
+<p class="sm">Two purple parents had a white kid. That is how a trait "skips" a generation.</p></div>
+</div>
+
+<div class="box"><h2>You only ever need these three</h2>
+<div class="row">
+<div class="c"><svg id="b2"></svg><b>Aa × Aa → 3 : 1</b><br><span class="sm">both parents are hidden carriers</span></div>
+<div class="c"><svg id="b3"></svg><b>Aa × aa → 1 : 1</b><br><span class="sm">half and half</span></div>
+<div class="c"><svg id="b4"></svg><b>AA × aa → all purple</b><br><span class="sm">every kid is Aa</span></div>
+</div></div>
+
+<div class="row">
+<div class="box k"><h2>Working backwards (they ask this a lot)</h2>
+<p>Kids come out about <b>3 : 1</b> → parents were <b>Aa × Aa</b>.</p>
+<p>Kids come out about <b>1 : 1</b> → parents were <b>Aa × aa</b>.</p>
+<p>Any kid shows the <b>quiet</b> trait → <b>both</b> parents carry a small a.</p>
+<p class="sm">"Is this purple plant AA or Aa?" Cross it with a white one (aa). Any white kids → it was Aa. This is a <span class="w">testcross</span>.</p></div>
+<div class="box"><h2>Chances without a square</h2>
+<p><b>"AND" → multiply.</b> Like flipping two coins: heads AND heads = ½ × ½ = ¼.</p>
+<p>Aa × Aa, chance of an aa kid: a from mom (½) AND a from dad (½) = <b>¼</b>.</p>
+<p><b>"OR" → add.</b> Chance of AA <i>or</i> aa = ¼ + ¼ = ½.</p>
+<p class="sm">Every kid is a fresh flip. Earlier kids do not change the odds.</p></div>
+</div>
+
+<div class="box"><h2>Two genes at once: do each gene alone, then multiply</h2>
+<div class="row" style="align-items:center"><div style="flex:1.4">
+<p><b>AaBb × AaBb. What fraction of kids are purple AND short?</b> (A = purple, bb = short)</p>
+<p><span class="num">1</span>Color only: Aa × Aa → <b>¾</b> purple.</p>
+<p><span class="num">2</span>Height only: Bb × Bb → <b>¼</b> short.</p>
+<p><span class="num">3</span>Both: ¾ × ¼ = <b>3/16</b>.</p></div>
+<div class="box g"><p>Do all four combos this way and you get the famous</p><p class="big c">9 : 3 : 3 : 1</p><p class="sm">9 both loud · 3 loud/quiet · 3 quiet/loud · 1 both quiet. It is just 3:1 times 3:1.</p><p class="sm">AaBb × aabb gives <b>1 : 1 : 1 : 1</b>.</p></div></div></div>
+<div class="foot">From zero · B</div>
+</div>
+
+<!-- ============ C ============ -->
+<div class="page" style="font-size:10.3pt;gap:5px">
+<div class="hd"><div class="n">C</div><div class="t"><h1>Chi-square and family trees</h1><div class="q">Chi-square answers one question: is my count close enough to my prediction, or is something else going on?</div></div></div>
+
+<div class="box"><h2>The idea</h2><svg id="c1"></svg></div>
+
+<div class="row">
+<div class="box" style="flex:1.5"><h2>The table. Fill it left to right.</h2>
+<table><tr><th></th><th>got<br>(o)</th><th>predicted<br>(e)</th><th>how far off<br>o − e</th><th>square it</th><th>÷ predicted</th></tr>
+<tr><td><b>Full wings</b></td><td>150</td><td>200</td><td>−50</td><td>2500</td><td>12.5</td></tr>
+<tr><td><b>Tiny wings</b></td><td>250</td><td>200</td><td>+50</td><td>2500</td><td>12.5</td></tr>
+<tr><th colspan="5" style="text-align:right">add the last column → χ² =</th><th>25</th></tr></table>
+<p class="sm"><b>Predicted</b> = total × the fraction you expect. 400 flies, 1:1 → 200 and 200. For 3:1 → ¾ and ¼ of the total.</p></div>
+<div class="box k"><h2>The cutoff</h2>
+<p>Count your groups, subtract 1. That is the <span class="w">degrees of freedom</span>.</p>
+<table style="color:#000;background:#fff"><tr><th>groups</th><td>2</td><td>3</td><td>4</td></tr><tr><th>cutoff</th><td><b>3.84</b></td><td><b>5.99</b></td><td><b>7.81</b></td></tr></table>
+<p class="sm">(The cutoff table is given on the test. Use the 0.05 row.)</p>
+<p><b>Below the cutoff:</b> close enough, just luck.</p><p><b>Above the cutoff:</b> too far off, something real.</p></div>
+</div>
+
+<div class="box g"><h2>The exact sentences to write</h2>
+<p><b>Before you start</b> (the <span class="w">null hypothesis</span>): "There is no significant difference between the observed and expected numbers."</p>
+<p><b>If below:</b> "χ² (0.16) is less than the critical value (3.84), so I <b>fail to reject</b> the null hypothesis. The difference is due to chance."</p>
+<p><b>If above:</b> "χ² (25) is greater than the critical value (3.84), so I <b>reject</b> the null hypothesis. The difference is not due to chance."</p>
+<p class="sm">Never write "accept" or "prove". If you reject, a reason is usually: the two genes sit on the same chromosome (page D).</p></div>
+
+<div class="box"><h2>Family trees (pedigrees)</h2><svg id="c2"></svg></div>
+
+<div class="row">
+<div class="box k"><h2>How to label one</h2>
+<p><span class="num" style="background:#fff;color:#000">1</span>Hidden trait (recessive): every filled-in person is <b>aa</b>.</p>
+<p><span class="num" style="background:#fff;color:#000">2</span>Their parents and their kids each have at least one <b>a</b>.</p>
+<p><span class="num" style="background:#fff;color:#000">3</span>Unfilled but has an aa parent or aa kid → <b>Aa</b>.</p></div>
+<div class="box"><h2>The classic chance questions</h2>
+<p>Two carriers (Aa × Aa): each kid has a <b>¼</b> chance of the disease.</p>
+<p>Their <i>healthy</i> kid: chance of being a carrier is <b>⅔</b> (cross out the aa box, 2 of the 3 left are Aa).</p></div>
+</div>
+<div class="foot">From zero · C</div>
+</div>
+
+<!-- ============ D ============ -->
+<div class="page">
+<div class="hd"><div class="n">D</div><div class="t"><h1>The exceptions, and the lab</h1><div class="q">Same squares. The only thing that changes is how the letters turn into what you see.</div></div></div>
+
+<div class="box"><h2>What does the Aa (mixed) kid look like?</h2><svg id="d1"></svg></div>
+
+<div class="row">
+<div class="box"><h2>Blood type</h2>
+<p class="sm">Three versions exist: <b>A</b>, <b>B</b>, and <b>O</b>. A and B are both loud. O is quiet.</p>
+<table><tr><th>you have</th><td>AA or AO</td><td>BB or BO</td><td>AB</td><td>OO</td></tr><tr><th>your type</th><td><b>A</b></td><td><b>B</b></td><td><b>AB</b></td><td><b>O</b></td></tr></table>
+<p class="sm">AO × BO parents can have all four types. Two O parents: only O kids.</p></div>
+<div class="box" style="flex:1.2"><h2>Why some traits hit boys more (sex-linked)</h2><svg id="d2"></svg>
+<p class="sm">The gene is on the <b>X</b>. Girls have two X's, so a good copy can cover a bad one. Boys have <b>one X</b>, so one bad copy shows. A boy's X always comes from <b>mom</b>. Colorblindness, hemophilia.</p></div>
+</div>
+
+<div class="row">
+<div class="box g" style="flex:1.3"><h2>Linked genes: two genes on the SAME chromosome</h2><svg id="d3"></svg>
+<p class="sm">They ride together, so the kids mostly look like the two original combos (<b>big groups</b>). A swap between the genes makes a new combo (<b>small groups</b>).</p>
+<p><b>Distance = small groups ÷ total × 100</b></p>
+<p class="sm">965, 944, 206, 185 → (206 + 185) ÷ 2300 = <b>17%</b> = 17 map units apart. Farther apart = more swaps.</p></div>
+<div class="box"><h2>Other one-liners</h2>
+<p class="sm"><b>Epistasis:</b> one gene switches another off. Ratio 9 : 3 : 4.</p>
+<p class="sm"><b>Polygenic:</b> many genes add up → smooth range, bell curve (height).</p>
+<p class="sm"><b>Pleiotropy:</b> one gene causes many symptoms (sickle cell).</p>
+<p class="sm"><b>Mitochondria DNA:</b> comes only from mom, to all her kids.</p>
+<p class="sm"><b>Environment:</b> same genes, different look (flower color changes with soil pH).</p></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.3"><h2>The gel lab: sorting DNA pieces by size</h2><svg id="d4"></svg></div>
+<div class="box k"><h2>How to read it</h2>
+<p><span class="num" style="background:#fff;color:#000">1</span><b>PCR</b> makes billions of copies of one piece of your gene.</p>
+<p><span class="num" style="background:#fff;color:#000">2</span>An enzyme <b>cuts</b> one version of the gene, not the other.</p>
+<p><span class="num" style="background:#fff;color:#000">3</span>Electricity pulls DNA down the gel. <b>Small pieces travel farther.</b></p>
+<p>Only the big band → both uncut.<br>Only the two small bands → both cut.<br><b>All three bands → one of each (Aa).</b></p></div>
+</div>
+
+<div class="box"><h2>When DNA changes (mutations)</h2>
+<div class="row sm"><div><b>One letter swapped:</b> changes one building block of the protein. Small effect (sickle cell is this).</div><div><b>One letter added or deleted:</b> everything after it is read wrong (<span class="w">frameshift</span>). Big effect.</div><div><b>Whole extra or missing chromosome:</b> seen on a <span class="w">karyotype</span> (a photo of all the chromosomes). Caused by nondisjunction.</div></div></div>
+<div class="foot">From zero · D</div>
+</div>
+
+<script>
+function fl(cx,cy,fill,spots,r){r=r||7;let o='';for(let i=0;i<5;i++){const a=i*72*Math.PI/180;o+=`<circle cx="${cx+Math.sin(a)*r*1.15}" cy="${cy-Math.cos(a)*r*1.15}" r="${r}" fill="${fill}" stroke="#000" stroke-width="1.2"/>`;}
+ if(spots)for(let i=0;i<5;i++){const a=i*72*Math.PI/180;o+=`<circle cx="${cx+Math.sin(a)*r*1.15}" cy="${cy-Math.cos(a)*r*1.15}" r="${r/2}" fill="#000"/>`;}
+ return o+`<circle cx="${cx}" cy="${cy}" r="${r/2}" fill="#fff" stroke="#000"/>`;}
+function hchr(x,y,w,cls,g){let o=`<rect x="${x}" y="${y-6}" width="${w}" height="12" rx="6" class="${cls}"/>`;(g||[]).forEach(q=>{o+=`<rect x="${x+q[0]-9}" y="${y-10}" width="18" height="20" rx="3" fill="#fff" stroke="#000" stroke-width="1.4"/>`+T(x+q[0],y+5,q[1],12,800);});return o;}
+// A1
+put('a1','0 0 240 70',hchr(14,22,212,'m')+`<rect x="100" y="12" width="46" height="20" rx="3" fill="#fff" stroke="#000" stroke-width="1.6"/>`+T(123,27,'gene',10,800)+arrow(123,54,123,36)+T(123,65,'one stretch = one instruction',9));
+// A2
+put('a2','0 0 240 70',hchr(14,18,212,'m')+hchr(14,46,212,'p')+T(120,8,'from mom',9,700)+T(120,66,'from dad',9,700)+`<rect x="100" y="8" width="46" height="48" rx="4" fill="none" stroke="#000" stroke-dasharray="4 3"/>`);
+// A3
+put('a3','0 0 240 70',hchr(14,18,212,'m',[[110,'A']])+hchr(14,46,212,'p',[[110,'a']])+T(190,36,'same gene,',9)+T(190,47,'different version',9));
+// A4
+(function(){let s='';[['AA','#000','purple'],['Aa','#000','purple (carrier)'],['aa','#fff','white']].forEach((g,i)=>{const x=20+i*125;s+=`<rect x="${x}" y="4" width="104" height="66" rx="8" fill="${i==1?'#eee':'#fff'}" stroke="#000" stroke-width="1.4"/>`+T(x+30,44,g[0],20,800)+fl(x+76,34,g[1],0,8)+T(x+52,64,g[2],9.5,700);});put('a4','0 0 400 74',s);})();
+// A5
+put('a5','0 0 240 74',`<circle cx="46" cy="37" r="30" class="cell"/>`+T(46,44,'Aa',20,800)+T(46,74,'',8)+arrow(80,28,128,16)+arrow(80,46,128,58)+`<circle cx="150" cy="14" r="14" fill="#000"/>`+T(150,19,'A',13,800).replace('<text','<text fill="#fff"')+`<circle cx="150" cy="60" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>`+T(150,65,'a',13,800)+T(200,19,'half',10,700)+T(200,65,'half',10,700));
+// A6 meiosis big
+(function(){let s='';const y=50;
+function cap(x,n,t){return `<circle cx="${x-34}" cy="104" r="8" fill="#000"/>`+T(x-34,107.5,n,9,800).replace('<text','<text fill="#fff"')+T(x+6,108,t,9.5,700);}
+s+=cell(48,y,40)+ctd(34,44,30,0,'m')+ctd(60,56,30,0,'p')+ctd(58,30,16,0,'m')+ctd(36,72,16,0,'p')+T(48,108,'body cell: 2 of each',9.5,700);
+s+=arrow(92,y,108,y)+cell(152,y,40)+dup(136,40,32,'m')+dup(166,58,32,'p')+dup(164,28,16,'m')+dup(138,74,16,'p')+cap(152,'1','copy');
+s+=arrow(196,y,212,y)+cell(256,y,40)+L(256,12,256,88,'dash')+dup(244,36,32,'m','p')+dup(268,36,32,'p')+ctd(264,36,32,-13,'p','m')+dup(245,70,16,'p')+dup(267,70,16,'m')+cap(256,'2','pair + swap');
+s+=arrow(300,y,316,y)+cell(366,y,48,38)+dup(336,38,32,'m','p')+dup(396,38,32,'p')+ctd(392,38,32,-13,'p','m')+dup(337,70,16,'p')+dup(395,70,16,'m')+arrow(356,50,348,50)+arrow(376,50,384,50)+cap(366,'3','pairs split');
+s+=arrow(418,y,434,y)+cell(480,y,42,36)+ctd(458,40,28,0,'m')+ctd(502,40,28,0,'m','p')+ctd(458,68,14,0,'p')+ctd(502,68,14,0,'p')+arrow(472,50,466,50)+arrow(488,50,494,50)+cap(480,'4','copies split');
+s+=arrow(526,y,542,y);[['m',null,'p'],['m','p','p'],['p','m','m'],['p',null,'m']].forEach((q,i)=>{const cx=570+i*48;s+=cell(cx,y,21)+ctd(cx-6,y,24,0,q[0],q[1])+ctd(cx+8,y+4,12,0,q[2]);});
+s+=T(642,108,'4 sex cells: 1 of each, all different',9.5,700);
+put('a6','0 4 760 110',s);})();
+// Punnett pictures
+function pun(top,side,sz,x0,y0,labels){let s='';const c=sz;
+ top.forEach((t,i)=>{s+=`<rect x="${x0+c+i*c}" y="${y0}" width="${c}" height="${c*.62}" fill="#000"/>`+T(x0+c*1.5+i*c,y0+c*.44,t,c*.34,800).replace('<text','<text fill="#fff"');});
+ side.forEach((t,j)=>{s+=`<rect x="${x0+c*.38}" y="${y0+c*.62+j*c}" width="${c*.62}" height="${c}" fill="#000"/>`+T(x0+c*.69,y0+c*.62+j*c+c*.6,t,c*.34,800).replace('<text','<text fill="#fff"');});
+ side.forEach((a,j)=>top.forEach((b,i)=>{const g=[a,b].sort().join('');const dom=g.includes('A');const x=x0+c+i*c,y=y0+c*.62+j*c;
+  s+=`<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="${dom?'#e4e4e4':'#fff'}" stroke="#000" stroke-width="1.4"/>`+fl(x+c*.5,y+c*.38,dom?'#000':'#fff',0,c*.12)+T(x+c*.5,y+c*.9,g,c*.26,800);}));
+ return s;}
+(function(){let s=pun(['A','a'],['A','a'],62,60,18);
+s+=T(184,12,'dad\'s sperm',11,700)+`<text x="70" y="118" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90 70 118)">mom's eggs</text>`;
+s+=fl(290,40,'#000',0,7)+T(304,44,'= purple (has a big A)',10,400,'start')+fl(290,74,'#fff',0,7)+T(304,78,'= white (aa only)',10,400,'start');
+s+=T(290,110,'3 boxes purple',11,800,'start')+T(290,126,'1 box white',11,800,'start')+T(290,150,'AA : Aa : aa',10,400,'start')+T(290,164,'1  :  2  :  1',10,400,'start');
+put('b1','0 0 430 186',s);})();
+put('b2','0 0 150 112',pun(['A','a'],['A','a'],40,10,6));
+put('b3','0 0 150 112',pun(['A','a'],['a','a'],40,10,6));
+put('b4','0 0 150 112',pun(['A','A'],['a','a'],40,10,6));
+// C1 chi idea
+(function(){let s='';const x0=40,x1=720,y=66;const X=v=>x0+(x1-x0)*Math.min(v,10)/10;
+s+=T(380,14,'You predicted 200 full-wing and 200 tiny-wing flies.',11,700);
+s+=`<rect x="${x0}" y="${y-18}" width="${X(3.84)-x0}" height="36" fill="#fff" stroke="#000" stroke-width="1.5"/><rect x="${X(3.84)}" y="${y-18}" width="${x1-X(3.84)}" height="36" fill="url(#hat)" stroke="#000" stroke-width="1.5"/>`;
+s+=T((x0+X(3.84))/2,y-3,'CLOSE ENOUGH',11,800)+T((x0+X(3.84))/2,y+11,'just luck',9.5);
+s+=`<rect x="${X(5.2)}" y="${y-14}" width="${X(9.4)-X(5.2)}" height="28" rx="5" fill="#fff" stroke="#000"/>`+T((X(5.2)+X(9.4))/2,y-2,'TOO FAR OFF',11,800)+T((X(5.2)+X(9.4))/2,y+10,'something real is happening',9.5);
+s+=L(X(3.84),y-30,X(3.84),y+18)+T(X(3.84),y-34,'the cutoff: 3.84',10,800);
+s+=`<circle cx="${X(0.16)}" cy="${y+30}" r="5"/>`+T(X(0.16)+10,y+34,'got 196 and 204 → score 0.16',10,700,'start');
+s+=`<circle cx="${X(10)}" cy="${y+30}" r="5"/>`+T(X(10)-10,y+34,'got 150 and 250 → score 25',10,700,'end');
+s+=T(380,y+52,'Chi-square turns "how far off am I" into one score. Compare the score with the cutoff.',10);
+put('c1','0 0 760 122',s);})();
+// C2 pedigrees
+(function(){let s='';
+s+=person(20,16,'M',0)+T(36,20,'male',9,400,'start')+person(86,16,'F',0)+T(102,20,'female',9,400,'start')+person(160,16,'M',1)+T(176,20,'has the trait',9,400,'start')+person(262,16,'F',.5)+T(278,20,'carrier (hides it)',9,400,'start')+T(400,20,'A line across = couple. Lines down = their kids.',9,400,'start');
+const y=58;
+s+=`<rect x="4" y="38" width="244" height="112" rx="8" fill="#fff" stroke="#000"/>`+fam(90,150,y,{s:'M',f:.5},{s:'F',f:.5},[{x:70,s:'F',f:1},{x:120,s:'M',f:0},{x:170,s:'F',f:0}],44)+T(126,128,'Healthy parents, sick kid',10,800)+T(126,142,'→ hidden (RECESSIVE) trait',10,700);
+s+=`<rect x="258" y="38" width="244" height="112" rx="8" fill="#fff" stroke="#000"/>`+fam(344,404,y,{s:'M',f:1},{s:'F',f:1},[{x:324,s:'M',f:1},{x:374,s:'F',f:0},{x:424,s:'M',f:1}],44)+T(380,128,'Sick parents, healthy kid',10,800)+T(380,142,'→ loud (DOMINANT) trait',10,700);
+s+=`<rect x="512" y="38" width="244" height="112" rx="8" fill="#fff" stroke="#000"/>`+fam(598,658,y,{s:'M',f:0},{s:'F',f:.5},[{x:578,s:'M',f:1},{x:628,s:'M',f:0},{x:678,s:'F',f:.5}],44)+T(634,128,'Mostly boys, through moms',10,800)+T(634,142,'→ on the X (SEX-LINKED)',10,700);
+put('c2','0 0 760 152',s);})();
+// D1
+(function(){let s='';const W=253;
+[['Normal','#000',0,'looks like the loud parent','red × white → red'],['Incomplete dominance','#999',0,'a BLEND','red × white → pink'],['Codominance','#fff',1,'BOTH at once, in patches','red × white → red-and-white']].forEach((c,i)=>{const x=i*W;
+ s+=`<rect x="${x+4}" y="2" width="${W-8}" height="22" rx="6" fill="#000"/>`+T(x+W/2,17,c[0],11,800).replace('<text','<text fill="#fff"');
+ s+=fl(x+48,56,'#000',0,9)+T(x+78,62,'×',15,800)+fl(x+108,56,'#fff',0,9)+arrow(x+134,56,x+160,56)+fl(x+196,56,c[1],c[2],11);
+ s+=T(x+W/2,94,c[3],11,800)+T(x+W/2,108,c[4],9.5);if(i)s+=L(x,28,x,110,'dash');});
+put('d1','0 0 760 112',s);})();
+// D2
+(function(){let s='';
+function xs(x,y,cls,lab){return `<rect x="${x}" y="${y}" width="12" height="44" rx="6" class="${cls}"/>`+(lab?`<rect x="${x-4}" y="${y+12}" width="20" height="16" rx="3" fill="#fff" stroke="#000" stroke-width="1.3"/>`+T(x+6,y+24,lab,9,800):'');}
+s+=T(60,10,'girl: X X',10,800)+xs(40,16,'m','ok')+xs(70,16,'p','bad')+T(60,74,'fine (good copy covers)',9);
+s+=T(230,10,'boy: X Y',10,800)+xs(206,16,'p','bad')+`<rect x="240" y="16" width="12" height="22" rx="6" class="m"/>`+T(246,50,'Y: no copy',8)+T(230,74,'shows the trait',9,800);
+s+=L(140,6,140,76,'dash');
+put('d2','0 0 320 78',s);})();
+// D3
+(function(){let s='';s+=hchr(10,16,150,'m',[[40,'A'],[112,'B']])+hchr(10,42,150,'p',[[40,'a'],[112,'b']])+arrow(172,29,196,29);
+[['AB',17,1,'many'],['ab',17,1,'many'],['Ab',11,0,'few'],['aB',11,0,'few']].forEach((g,i)=>{const cx=222+i*44;s+=`<circle cx="${cx}" cy="29" r="${g[1]}" fill="${g[2]?'#000':'#fff'}" stroke="#000" stroke-width="1.4"/>`+T(cx,33,g[0],g[2]?11:8.5,800).replace('<text','<text fill="'+(g[2]?'#fff':'#000')+'"')+T(cx,60,g[3],9.5,700);});
+put('d3','0 0 400 64',s);})();
+// D4 gel
+(function(){let s='';const gx=70,gy=16,gw=240,gh=110;s+=`<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="4" fill="#e4e4e4" stroke="#000" stroke-width="1.5"/>`;
+const Y=bp=>gy+16+(Math.log(400)-Math.log(bp))/(Math.log(400)-Math.log(70))*(gh-28);
+[['ruler',[300,250,200,150,100]],['AA',[150,100]],['Aa',[250,150,100]],['aa',[250]]].forEach((l,i)=>{const x=gx+18+i*56;s+=T(x+18,gy-4,l[0],10,800);l[1].forEach(bp=>{s+=`<rect x="${x}" y="${Y(bp)-2.5}" width="36" height="${i?5:2.5}" rx="1" fill="#000"/>`;});});
+s+=T(gx-8,Y(250)+3,'big',9.5,700,'end')+T(gx-8,Y(100)+3,'small',9.5,700,'end')+arrow(gx+gw+16,gy+10,gx+gw+16,gy+gh-8)+T(gx+gw+26,gy+gh/2,'DNA moves',9.5,400,'start')+T(gx+gw+26,gy+gh/2+12,'this way',9.5,400,'start');
+put('d4','0 0 420 132',s);})();
+</script>
+</div>
+
+<!-- ================= PAGE 1 MEIOSIS ================= -->
+<div class="page">
+<div class="hd"><div class="n">1</div><div class="t"><h1>Meiosis: one cell in, four different cells out</h1><div class="q">Can you draw it, say what separates when, and name where the variation comes from?</div></div><div class="tag">Key: solid = from mom, outline = from dad. X shape = one chromosome that has been copied (2 sister chromatids).</div></div>
+
+<div class="box"><svg id="meio"></svg></div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">1</span>The whole idea in 3 lines</h2>
+<ul><li><b>Copy once, divide twice.</b> 2n → n. Four haploid gametes.</li>
+<li><b>Meiosis I separates homologous pairs</b> (mom's copy from dad's copy). This is the step that halves the number.</li>
+<li><b>Meiosis II separates sister chromatids</b>. It is just mitosis on a haploid cell.</li></ul>
+<div class="say">Why halve? So that sperm (n) + egg (n) = zygote (2n). The number stays constant each generation.</div></div>
+<div class="box"><h2><span class="b">2</span>Three sources of variation</h2>
+<ol><li><b>Crossing over</b> (prophase I): non-sister chromatids of a homologous pair swap pieces. Makes <b>recombinant</b> chromosomes: new allele combos on one chromosome.</li>
+<li><b>Independent assortment</b> (metaphase I): each pair lines up facing a random way. 2<sup>n</sup> combos. Humans: 2<sup>23</sup> ≈ 8.4 million.</li>
+<li><b>Random fertilization</b>: any sperm × any egg. 8.4 M × 8.4 M ≈ 70 trillion.</li></ol></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.25"><h2><span class="b">3</span>Mitosis vs meiosis</h2>
+<table><tr><th></th><th>Mitosis</th><th>Meiosis</th></tr>
+<tr><td><b>Purpose</b></td><td>growth, repair</td><td>make gametes</td></tr>
+<tr><td><b>Divisions</b></td><td>1</td><td>2</td></tr>
+<tr><td><b>Cells made</b></td><td>2, diploid (2n)</td><td>4, haploid (n)</td></tr>
+<tr><td><b>Genetically</b></td><td>identical clones</td><td>all different</td></tr>
+<tr><td><b>Homologs pair + cross over?</b></td><td>no</td><td>yes, prophase I</td></tr>
+<tr><td><b>At the metaphase plate</b></td><td>single file</td><td>meiosis I: <b>in pairs</b></td></tr>
+<tr><td><b>What separates</b></td><td>sisters</td><td>I: homologs. II: sisters</td></tr></table>
+<p class="sm"><b>Both:</b> DNA copied once in S phase first, both use spindle fibers, both pass a full set of information on.</p></div>
+<div class="box"><h2><span class="b">4</span>Nondisjunction: failure to separate</h2><svg id="nondis"></svg>
+<p class="sm">n+1 gamete + normal gamete = <b>trisomy</b> (2n+1). Example: trisomy 21 = Down syndrome. n−1 + normal = <b>monosomy</b> (2n−1).</p></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">5</span>Mendel's laws ARE meiosis</h2>
+<table class="l"><tr><th>Law</th><th>What happens</th><th>Where</th></tr>
+<tr><td><b>Segregation</b></td><td>the 2 alleles of a gene split up, each gamete gets 1</td><td>homologs separate, <b>anaphase I</b></td></tr>
+<tr><td><b>Independent assortment</b></td><td>genes on <i>different</i> chromosomes sort independently</td><td>random line-up, <b>metaphase I</b></td></tr></table>
+<div class="trap">"Sister chromatids separate in meiosis I." No. Sisters stay joined until anaphase II.</div></div>
+<div class="box g"><h2><span class="b">6</span>Sexual vs asexual (Day 1)</h2>
+<table><tr><th></th><th>Asexual</th><th>Sexual</th></tr>
+<tr><td><b>Parents</b></td><td>1</td><td>2</td></tr><tr><td><b>Offspring</b></td><td>clones</td><td>varied</td></tr>
+<tr><td><b>Cost</b></td><td>cheap, fast</td><td>slow, need a mate</td></tr>
+<tr><td><b>Wins when</b></td><td>environment is stable</td><td>environment changes</td></tr></table>
+<div class="say">FRQ line: "Variation means some offspring are more likely to survive a changed environment, so the population can adapt."</div></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 1 · Campbell ch. 13</div>
+</div>
+
+<!-- ================= PAGE 2 MENDEL ================= -->
+<div class="page">
+<div class="hd"><div class="n">2</div><div class="t"><h1>Mendel: Punnett squares and probability</h1><div class="q">Given two parents, what fraction of the kids are ___? Given the kids, what were the parents?</div></div><div class="tag">Genotype = the letters (Aa). Phenotype = what you see (tall). Homozygous = AA or aa. Heterozygous = Aa.</div></div>
+
+<div class="row">
+<div class="box" style="flex:1.5"><h2><span class="b">1</span>A Punnett square is just "which gamete met which gamete"</h2>
+<div class="row" style="align-items:center"><div>
+<table class="pun"><tr><td class="x"></td><th>A</th><th>a</th></tr><tr><th>A</th><td class="s2">AA</td><td class="s2">Aa</td></tr><tr><th>a</th><td class="s2">Aa</td><td class="s1">aa</td></tr></table>
+<p class="c sm"><b>Aa × Aa</b><br>shaded = shows dominant</p></div>
+<div><ol><li>Each parent's gametes go on an edge. A heterozygote makes ½ A and ½ a.</li><li>Fill each box = one from top + one from side.</li><li>Each box = ¼ of the offspring.</li></ol>
+<p><b>Genotype</b> 1 AA : 2 Aa : 1 aa<br><b>Phenotype</b> 3 dominant : 1 recessive</p></div></div></div>
+<div class="box g"><h2><span class="b">2</span>Ratios to know cold</h2>
+<table><tr><th>Cross</th><th>Phenotype ratio</th></tr>
+<tr><td>Aa × Aa</td><td><b>3 : 1</b></td></tr>
+<tr><td>Aa × aa <span class="xs">(testcross)</span></td><td><b>1 : 1</b></td></tr>
+<tr><td>AA × aa</td><td>all dominant (all Aa)</td></tr>
+<tr><td>AaBb × AaBb</td><td><b>9 : 3 : 3 : 1</b></td></tr>
+<tr><td>AaBb × aabb</td><td><b>1 : 1 : 1 : 1</b></td></tr></table>
+<p class="sm"><b>Work backwards:</b> see 3:1 in kids → both parents Aa. See 1:1 → Aa × aa. Any recessive kid → <i>both</i> parents carry a.</p></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">3</span>Testcross: is this dominant-looking one AA or Aa?</h2>
+<p>Cross the unknown with <b>aa</b>. The aa parent can only give <b>a</b>, so the kids reveal the unknown's gametes.</p>
+<div class="row"><div class="c"><table class="pun"><tr><td class="x"></td><th>A</th><th>A</th></tr><tr><th>a</th><td class="s2">Aa</td><td class="s2">Aa</td></tr><tr><th>a</th><td class="s2">Aa</td><td class="s2">Aa</td></tr></table><span class="sm">all dominant → it was <b>AA</b></span></div>
+<div class="c"><table class="pun"><tr><td class="x"></td><th>A</th><th>a</th></tr><tr><th>a</th><td class="s2">Aa</td><td class="s1">aa</td></tr><tr><th>a</th><td class="s2">Aa</td><td class="s1">aa</td></tr></table><span class="sm">any recessive kid → it was <b>Aa</b></span></div></div></div>
+<div class="box k"><h2><span class="b">4</span>The two probability rules (skip the big square)</h2>
+<p><span class="kbd">AND</span> = <b>multiply.</b> Two independent things both happen.</p>
+<p><span class="kbd">OR</span> = <b>add.</b> One outcome can happen more than one way.</p>
+<div class="say">Aa × Aa. P(aa) = ½ × ½ = ¼ (a from mom AND a from dad).<br>P(Aa) = ¼ + ¼ = ½ (A from mom, a from dad OR a from mom, A from dad).</div>
+<p class="sm">Each child is a fresh roll. "They already had 3 boys" changes nothing: next is still ½.</p></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.35"><h2><span class="b">5</span>Dihybrid: AaBb × AaBb → 9 : 3 : 3 : 1</h2>
+<div class="row" style="align-items:flex-start"><div style="flex:1.5">
+<table class="pun" style="font-size:8pt"><tr><td class="x"></td><th>AB</th><th>Ab</th><th>aB</th><th>ab</th></tr>
+<tr><th>AB</th><td class="s1">AABB</td><td class="s1">AABb</td><td class="s1">AaBB</td><td class="s1">AaBb</td></tr>
+<tr><th>Ab</th><td class="s1">AABb</td><td class="s2">AAbb</td><td class="s1">AaBb</td><td class="s2">Aabb</td></tr>
+<tr><th>aB</th><td class="s1">AaBB</td><td class="s1">AaBb</td><td class="s3">aaBB</td><td class="s3">aaBb</td></tr>
+<tr><th>ab</th><td class="s1">AaBb</td><td class="s2">Aabb</td><td class="s3">aaBb</td><td class="s4">aabb</td></tr></table>
+<style>table.pun[style] td,table.pun[style] th{width:40px;font-size:7.6pt}</style></div>
+<div><p class="sm"><b>FOIL</b> the gametes of AaBb:<br><b>AB, Ab, aB, ab</b> (¼ each)</p>
+<table style="margin-top:3px"><tr><td class="s1">9</td><td class="l">A_ B_ both dom</td></tr><tr><td class="s2">3</td><td>A_ bb</td></tr><tr><td class="s3">3</td><td>aa B_</td></tr><tr><td class="s4">1</td><td>aa bb both rec</td></tr></table>
+<p class="xs">A_ means AA or Aa.</p></div></div></div>
+<div class="box"><h2><span class="b">6</span>Faster: one gene at a time, then multiply</h2>
+<p><b>AaBb × AaBb. P(A_ bb)?</b></p>
+<svg id="branch"></svg>
+<p class="sm">Gene A alone: ¾ A_. Gene B alone: ¼ bb. Multiply: ¾ × ¼ = <b>3/16</b>. Same as the square, no 16 boxes.</p>
+<p class="sm"><b>TtDd × ttDd (her slide). P(tt dd)?</b> Tt×tt → ½ tt. Dd×Dd → ¼ dd. Answer ½ × ¼ = <b>⅛</b>.</p>
+<p class="sm"><b>AaBbCc × AaBbCc. P(aabbcc)?</b> ¼ × ¼ × ¼ = <b>1/64</b>.</p></div>
+</div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">7</span>How many gamete types?</h2><p><b>2<sup>(number of heterozygous genes)</sup></b></p><p class="sm">AABB → 1 (AB). Aabb → 2 (Ab, ab). AaBb → 4. AaBbCc → 8. AaBBCc → 4.</p></div>
+<div class="box"><h2><span class="b">8</span>Vocabulary she listed</h2><p class="sm"><b>True-breeding</b> = homozygous. <b>P</b> = parents, <b>F1</b> = their kids, <b>F2</b> = F1 × F1. <b>Monohybrid</b> = 1 gene, <b>dihybrid</b> = 2 genes. <b>Allele</b> = version of a gene. <b>Locus</b> = the gene's address on the chromosome.</p></div>
+<div class="box d"><h2>Try it</h2><p class="sm">24 kids: 17 freckles, 7 none. Parents? <br>Purple × white gives 9 purple, 9 white. Parents?</p><div class="ans">17:7 ≈ 3:1 → Aa × Aa. &nbsp; 1:1 → Pp × pp.</div></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 2 · Campbell ch. 14</div>
+</div>
+
+<!-- ================= PAGE 3 CHI SQUARE ================= -->
+<div class="page">
+<div class="hd"><div class="n">3</div><div class="t"><h1>Chi-square: is my data close enough to what I predicted?</h1><div class="q">The table, the number, the decision, and the sentence to write. This is the most common calculation on the Unit 5 FRQ.</div></div><div class="tag">It measures how far observed is from expected. Small number = close = chance. Big number = something else is going on.</div></div>
+
+<div class="row">
+<div class="box k" style="flex:1.1"><h2><span class="b">1</span>The formula, in words</h2>
+<p class="c" style="font:700 17pt Georgia,serif;margin:4px 0">χ² = Σ (o − e)² / e</p>
+<p>For each category: <b>how far off was I</b> (o − e), <b>squared</b> so it is positive, <b>divided by e</b> so it is relative to how many I expected. Then <b>add them all up</b>.</p></div>
+<div class="box" style="flex:1.6"><h2><span class="b">2</span>The 5 steps, every time</h2>
+<ol><li><b>Null hypothesis (H₀):</b> "There is no significant difference between observed and expected. Any difference is due to chance."</li>
+<li><b>Expected</b> = total × the predicted fraction. Use <b>counts, never percents</b>.</li>
+<li>Fill the table, add up to get <b>χ²</b>.</li>
+<li><b>Degrees of freedom</b> = number of categories − 1.</li>
+<li>Compare with the <b>critical value</b> at p = 0.05.</li></ol></div>
+</div>
+
+<div class="box"><h2><span class="b">3</span>Worked example from her slides: flies, expected 1 : 1, 400 offspring. Got 150 full wings, 250 vestigial.</h2>
+<div class="row" style="align-items:center"><div style="flex:1.7">
+<table><tr><th>Phenotype</th><th>Observed (o)</th><th>Expected (e)</th><th>o − e</th><th>(o − e)²</th><th>(o − e)² / e</th></tr>
+<tr><td class="l">Full wings</td><td>150</td><td>200</td><td>−50</td><td>2500</td><td>12.5</td></tr>
+<tr><td class="l">Vestigial</td><td>250</td><td>200</td><td>+50</td><td>2500</td><td>12.5</td></tr>
+<tr><th>Total</th><th>400</th><th>400</th><th colspan="2">columns must match ↑</th><th>χ² = 25.0</th></tr></table>
+<p class="sm">df = 2 − 1 = <b>1</b> → critical value <b>3.84</b>. &nbsp; 25.0 &gt; 3.84 → <b>reject H₀</b>.</p></div>
+<div><p class="sm"><b>Same flies, 196 and 204:</b><br>(−4)²/200 + (4)²/200 = 0.08 + 0.08 = <b>0.16</b><br>0.16 &lt; 3.84 → <b>fail to reject H₀</b>. The 1:1 ratio fits.</p></div></div></div>
+
+<div class="box"><h2><span class="b">4</span>The decision, as a picture</h2><svg id="chiline"></svg></div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">5</span>Critical values (given on the formula sheet)</h2>
+<table><tr><th>df</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+<tr><td><b>p = 0.05</b></td><td><b>3.84</b></td><td><b>5.99</b></td><td><b>7.81</b></td><td>9.49</td><td>11.07</td></tr>
+<tr><td>p = 0.01</td><td>6.63</td><td>9.21</td><td>11.34</td><td>13.28</td><td>15.09</td></tr></table>
+<p class="sm">2 phenotypes → df 1. &nbsp; 4 phenotypes (dihybrid) → df 3. &nbsp; 5 M&amp;M colors → df 4.</p>
+<p class="sm"><b>p = 0.05 means:</b> if H₀ is true, a difference this big would happen by chance less than 5% of the time.</p></div>
+<div class="box"><h2><span class="b">6</span>The sentences that earn the points</h2>
+<div class="say"><b>Fail to reject:</b> "χ² of 0.16 is less than the critical value of 3.84 (df = 1, p = 0.05), so we fail to reject the null hypothesis. The difference between observed and expected is due to chance. The data support a 1:1 ratio."</div>
+<div class="say"><b>Reject:</b> "χ² of 25.0 is greater than 3.84, so we reject the null hypothesis. The difference is statistically significant and is not due to chance alone."</div>
+<div class="trap">Never write "accept" or "prove". It is always <b>reject</b> or <b>fail to reject</b>.</div></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.5"><h2><span class="b">7</span>Dihybrid version: 160 offspring, expected 9 : 3 : 3 : 1</h2>
+<table><tr><th>Class</th><th>o</th><th>e = 160 × fraction</th><th>o − e</th><th>(o − e)²/e</th></tr>
+<tr><td>A_B_</td><td>94</td><td>160 × 9/16 = 90</td><td>4</td><td>16/90 = 0.18</td></tr>
+<tr><td>A_bb</td><td>27</td><td>160 × 3/16 = 30</td><td>−3</td><td>9/30 = 0.30</td></tr>
+<tr><td>aaB_</td><td>31</td><td>30</td><td>1</td><td>1/30 = 0.03</td></tr>
+<tr><td>aabb</td><td>8</td><td>160 × 1/16 = 10</td><td>−2</td><td>4/10 = 0.40</td></tr>
+<tr><th colspan="4">df = 4 − 1 = 3, critical 7.81</th><th>χ² = 0.91</th></tr></table>
+<p class="sm">0.91 &lt; 7.81 → fail to reject. The genes <b>assort independently</b>.</p></div>
+<div class="box k"><h2><span class="b">8</span>What a "reject" MEANS in genetics</h2>
+<p>The Mendelian prediction was wrong. Give a biological reason:</p>
+<ul><li>genes are <b>linked</b> on the same chromosome (page 5)</li><li>one genotype is <b>lethal</b> or less likely to survive</li><li>not simple dominance (epistasis, sex-linked…)</li><li>the parents were not the genotypes you assumed</li></ul>
+<p class="sm">Bigger sample size = more trustworthy result.</p></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 3 · Chi-square POGIL, M&amp;M lab, corn lab</div>
+</div>
+
+<script>
+// ---------- MEIOSIS ----------
+(function(){let s='';const y=62,R=43;
+// A interphase
+s+=cell(52,y,R)+dup(34,48,34,'m')+dup(66,74,34,'p')+dup(64,40,18,'m')+dup(36,84,18,'p');
+s+=T(52,124,'<tspan font-weight="700">Start: 2n = 4</tspan>',8.5)+T(52,134,'DNA already copied',7.5);
+// B prophase I
+s+=arrow(98,y,112,y)+cell(160,y,R)+dup(140,56,36,'m','p')+dup(153,56,36,'p');
+// fix: show swapped tips on inner chromatids
+s+=ctd(149,56,36,-13,'p','m');
+s+=dup(176,76,18,'m')+dup(187,76,18,'p');
+s+=T(160,124,'<tspan font-weight="700">Prophase I</tspan>',8.5)+T(160,134,'pairs zip up, CROSS OVER',7.5);
+// C metaphase I
+s+=arrow(206,y,220,y)+cell(268,y,R)+L(268,22,268,102,'dash')+dup(256,46,34,'m','p')+dup(280,46,34,'p');s+=ctd(276,46,34,-13,'p','m');
+s+=dup(257,82,18,'p')+dup(279,82,18,'m');
+s+=T(268,124,'<tspan font-weight="700">Metaphase I</tspan>',8.5)+T(268,134,'PAIRS at the middle,',7.5)+T(268,143,'random which way they face',7.5);
+// D anaphase I
+s+=arrow(314,y,328,y)+cell(386,y,54,40)+dup(352,48,34,'m','p')+dup(420,48,34,'p');s+=ctd(416,48,34,-13,'p','m');
+s+=dup(354,82,18,'p')+dup(418,82,18,'m')+arrow(372,60,364,60)+arrow(400,60,408,60);
+s+=T(386,124,'<tspan font-weight="700">Anaphase I</tspan>',8.5)+T(386,134,'HOMOLOGS pulled apart',7.5)+T(386,143,'(sisters still joined)',7.5);
+// E two cells
+s+=arrow(444,y,458,y);
+s+=cell(498,34,29)+dup(488,34,30,'m','p')+dup(510,34,16,'p');
+s+=cell(498,94,29)+dup(488,94,30,'p');s+=ctd(484,94,30,-13,'p','m');s+=dup(510,94,16,'m');
+s+=T(498,134,'<tspan font-weight="700">End of meiosis I</tspan>',8.5)+T(498,143,'2 cells, each n = 2',7.5);
+// brace label
+s+=`<rect x="540" y="10" width="216" height="112" rx="8" fill="#000"/>`;
+s+=T(648,30,'HAPLOID after meiosis I',10,700).replace('<text','<text fill="#fff"');
+['Count chromosomes by counting','centromeres. Each cell now has 2,','not 4. They are still X-shaped','(2 chromatids each), so one more','division is needed.'].forEach((t,i)=>{s+=T(648,48+i*14,t,8.6).replace('<text','<text fill="#fff"');});
+// Row 2: meiosis II
+const y2=206,r2=30;
+s+=T(18,170,'MEIOSIS II  (like mitosis)',9,700,'start');
+s+=cell(60,y2,r2)+L(60,180,60,232,'dash')+dup(60,196,28,'m','p')+dup(60,222,15,'p');
+s+=cell(132,y2,r2)+L(132,180,132,232,'dash')+dup(132,196,28,'p')+ctd(128,196,28,-13,'p','m')+dup(132,222,15,'m');
+s+=T(96,250,'<tspan font-weight="700">Metaphase II</tspan>',8.5)+T(96,260,'single file',7.5);
+s+=arrow(168,y2,184,y2);
+// anaphase II
+function an2(cx,a,b,c1,c2,t1,t2){let o=cell(cx,y2,38,r2);o+=ctd(cx-20,196,26,0,a,t1)+ctd(cx+20,196,26,0,a,t2)+ctd(cx-20,222,13,0,b)+ctd(cx+20,222,13,0,b);o+=arrow(cx-8,206,cx-14,206)+arrow(cx+8,206,cx+14,206);return o;}
+s+=an2(230,'m','p',0,0,null,'p')+an2(318,'p','m',0,0,'m',null);
+s+=T(274,250,'<tspan font-weight="700">Anaphase II</tspan>',8.5)+T(274,260,'SISTERS pulled apart',7.5);
+s+=arrow(362,y2,378,y2);
+// gametes
+const g=[['m',null,'p'],['m','p','p'],['p','m','m'],['p',null,'m']];
+g.forEach((q,i)=>{const cx=410+i*56;s+=cell(cx,y2,24)+ctd(cx-7,y2,26,0,q[0],q[1])+ctd(cx+9,y2+4,13,0,q[2]);});
+s+=T(494,250,'<tspan font-weight="700">4 gametes, each n = 2, all different</tspan>',8.5)+T(494,260,'two carry a recombinant (mixed) chromosome',7.5);
+s+=`<rect x="630" y="172" width="126" height="92" rx="8" fill="#eee" stroke="#000" stroke-width="1.2"/>`;
+['<tspan font-weight="700">Read the picture</tspan>','I: pairs split','II: sisters split','2n → n → n','1 cell → 2 → 4'].forEach((t,i)=>{s+=T(693,190+i*16,t,8.6);});
+put('meio','0 0 760 268',s);})();
+
+// ---------- NONDISJUNCTION ----------
+(function(){let s='';function g(x,y,t,bad){return `<circle cx="${x}" cy="${y}" r="13" fill="${bad?'#000':'#fff'}" stroke="#000" stroke-width="1.4"/><text x="${x}" y="${y+3}" font-size="8" font-weight="700" text-anchor="middle" fill="${bad?'#fff':'#000'}">${t}</text>`;}
+s+=T(80,12,'Error in meiosis I',8.5,700)+T(80,23,'(homologs stick together)',7.2);
+[['n+1',1],['n+1',1],['n−1',1],['n−1',1]].forEach((q,i)=>s+=g(26+i*36,44,q[0],q[1]));
+s+=T(80,72,'ALL 4 gametes abnormal',8,700);
+s+=L(160,4,160,76,'dash');
+s+=T(244,12,'Error in meiosis II',8.5,700)+T(244,23,'(sisters stick together)',7.2);
+[['n+1',1],['n−1',1],['n',0],['n',0]].forEach((q,i)=>s+=g(190+i*36,44,q[0],q[1]));
+s+=T(244,72,'2 abnormal, 2 normal',8,700);
+put('nondis','0 0 320 78',s);})();
+
+// ---------- BRANCH ----------
+(function(){let s='';
+s+=`<rect x="4" y="22" width="52" height="22" rx="5" fill="#000"/>`+T(30,37,'Aa × Aa',9,700).replace('<text','<text fill="#fff"');
+s+=L(56,33,96,14)+L(56,33,96,52);
+s+=`<rect x="96" y="3" width="60" height="22" rx="5" fill="#ddd" stroke="#000"/>`+T(126,18,'¾  A_',9.5,700);
+s+=`<rect x="96" y="41" width="60" height="22" rx="5" fill="#fff" stroke="#000"/>`+T(126,56,'¼  aa',9.5);
+s+=L(156,14,196,5)+L(156,14,196,27);
+s+=`<rect x="196" y="-5" width="52" height="18" rx="5" fill="#fff" stroke="#000"/>`+T(222,8,'¾  B_',8.5);
+s+=`<rect x="196" y="18" width="52" height="18" rx="5" fill="#ddd" stroke="#000"/>`+T(222,31,'¼  bb',8.5,700);
+s+=arrow(250,27,268,27)+T(296,31,'¾ × ¼ = 3/16',9.5,700);
+put('branch','0 -8 340 74',s);document.getElementById('branch').style.maxHeight='0.95in';})();
+
+// ---------- CHI LINE ----------
+(function(){let s='';const x0=40,x1=720,y=58;const X=v=>x0+(x1-x0)*Math.min(v,10)/10;
+s+=`<rect x="${x0}" y="${y-16}" width="${X(3.84)-x0}" height="32" fill="#fff" stroke="#000" stroke-width="1.4"/>`;
+s+=`<rect x="${X(3.84)}" y="${y-16}" width="${x1-X(3.84)}" height="32" fill="url(#hat)" stroke="#000" stroke-width="1.4"/>`;
+s+=T((x0+X(3.84))/2,y-2,'FAIL TO REJECT H₀',10,700)+T((x0+X(3.84))/2,y+10,'difference is just chance, prediction fits',8);
+s+=`<rect x="${X(5.3)}" y="${y-13}" width="${X(9.6)-X(5.3)}" height="26" rx="5" fill="#fff" stroke="#000"/>`;
+s+=T((X(5.3)+X(9.6))/2,y-2,'REJECT H₀',10,700)+T((X(5.3)+X(9.6))/2,y+10,'too far off to be chance, something else is going on',8);
+for(let v=0;v<=10;v+=1){s+=L(X(v),y+16,X(v),y+21)+T(X(v),y+31,v==10?'10+':v,8);}
+s+=L(X(3.84),y-32,X(3.84),y+16)+T(X(3.84),y-36,'critical value 3.84  (df = 1, p = 0.05)',9,700);
+s+=`<circle cx="${X(0.16)}" cy="${y-24}" r="4"/>`+T(X(0.16)+8,y-21,'0.16  (196 vs 204)',8,400,'start');
+s+=`<circle cx="${X(10)}" cy="${y-24}" r="4"/>`+T(X(10)-8,y-21,'25.0  (150 vs 250) →',8,400,'end');
+s+=T(x0-4,y+31,'χ²',10,700,'end');
+put('chiline','0 12 760 82',s);})();
+</script>
+
+
+<!-- ================= PAGE 4 NON-MENDELIAN ================= -->
+<div class="page">
+<div class="hd"><div class="n">4</div><div class="t"><h1>Non-Mendelian: when it is not 3 : 1</h1><div class="q">Read the clue in the question, name the pattern, then do the same Punnett square as always.</div></div><div class="tag">The square never changes. Only the rule for turning genotype into phenotype changes.</div></div>
+
+<div class="box"><h2><span class="b">1</span>Spot the pattern from the heterozygote</h2><svg id="hets"></svg></div>
+
+<div class="row">
+<div class="box" style="flex:1.2"><h2><span class="b">2</span>Blood type: multiple alleles + codominance</h2>
+<p class="sm">3 alleles: <b>I<sup>A</sup></b>, <b>I<sup>B</sup></b> (codominant with each other), <b>i</b> (recessive). You still only carry 2.</p>
+<table><tr><th>Type</th><th>A</th><th>B</th><th>AB</th><th>O</th></tr><tr><td><b>Genotype</b></td><td>I<sup>A</sup>I<sup>A</sup> or I<sup>A</sup>i</td><td>I<sup>B</sup>I<sup>B</sup> or I<sup>B</sup>i</td><td>I<sup>A</sup>I<sup>B</sup></td><td>ii</td></tr></table>
+<div class="row" style="align-items:center;margin-top:3px"><div><table class="pun"><tr><td class="x"></td><th>I<sup>A</sup></th><th>i</th></tr><tr><th>I<sup>B</sup></th><td>AB</td><td>B</td></tr><tr><th>i</th><td>A</td><td>O</td></tr></table></div>
+<div class="sm"><b>I<sup>A</sup>i × I<sup>B</sup>i</b> (packet #8)<br>¼ A, ¼ B, ¼ AB, ¼ O.<br>Two O parents → 100% O.<br>AB parent can never have an O child.</div></div>
+<p class="xs">Rh factor is a separate gene: + dominant, − recessive. Do it separately, then multiply.</p></div>
+<div class="box"><h2><span class="b">3</span>Sex-linked (X-linked recessive)</h2>
+<p class="sm">Gene is on the <b>X</b>. Y has no copy. A male has one X, so <b>one recessive allele = he shows it</b>.</p>
+<div class="row" style="align-items:center"><div><table class="pun"><tr><td class="x"></td><th>X<sup>C</sup></th><th>X<sup>c</sup></th></tr><tr><th>X<sup>C</sup></th><td>X<sup>C</sup>X<sup>C</sup></td><td class="s2">X<sup>C</sup>X<sup>c</sup></td></tr><tr><th>Y</th><td>X<sup>C</sup>Y</td><td class="s4">X<sup>c</sup>Y</td></tr></table><style>#p4 td{width:44px}</style></div>
+<div class="sm"><b>Carrier mom × normal dad</b><br>Daughters: 0 affected, ½ carriers.<br>Sons: <b>½ affected</b>.<br>Overall: ¼ of kids affected.</div></div>
+<ul class="sm"><li>Sons get their X from <b>mom</b>. Dad gives sons Y.</li><li>Dad gives his X to <b>every daughter</b>.</li><li>Colorblindness, hemophilia, Duchenne.</li></ul></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">4</span>Epistasis: one gene switches another off</h2><svg id="epi"></svg>
+<p class="sm">Lab coats. <b>ee</b> = no pigment deposited = yellow, whatever B says. BbEe × BbEe → <b>9 black : 3 brown : 4 yellow</b>.</p>
+<div class="tip">A 9:3:3:1 that got merged (9:3:4, 9:7, 12:3:1) = two genes interacting = epistasis.</div></div>
+<div class="box"><h2><span class="b">5</span>Polygenic: many genes, one trait</h2><svg id="poly"></svg>
+<p class="sm">Many genes each add a little → a <b>continuous range</b> and a <b>bell curve</b>. Height, skin color. (Not 2 or 3 neat categories.)</p></div>
+</div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">6</span>One gene, many effects, or one cell, one X</h2>
+<p class="sm"><b>Pleiotropy:</b> ONE gene → MANY traits. Sickle cell: one HBB mutation → anemia, pain, organ damage, malaria resistance. <i>Opposite of polygenic.</i></p>
+<p class="sm"><b>X-inactivation:</b> in each cell of a female, one X is randomly shut down (Barr body). Heterozygote = <b>mosaic</b>. Calico cat: orange patches and black patches.</p></div>
+<div class="box"><h2><span class="b">7</span>Genes outside the nucleus (5.5)</h2>
+<p class="sm"><b>Mitochondria and chloroplasts have their own DNA.</b> They come from the <b>egg's cytoplasm</b>, so they are inherited from the <b>mother only</b>.</p>
+<div class="say">Affected mom → all her kids. Affected dad → none of his kids. No Mendelian ratio.</div></div>
+<div class="box"><h2><span class="b">8</span>Environment changes phenotype (5.5)</h2>
+<p class="sm">Same genotype, different phenotype = <b>phenotypic plasticity</b>.</p>
+<ul class="sm"><li>Hydrangea color ← soil pH</li><li>Siamese cat / Himalayan rabbit dark tips ← cold skin</li><li>Arctic fox coat ← season</li><li>Height ← nutrition</li></ul></div>
+</div>
+
+<div class="box d"><h2>Try it</h2><div class="cols2 sm"><p>1. Roan bull × white cow. Fraction roan?</p><p>2. Pink × pink snapdragons. Ratio?</p><p>3. Colorblind dad × normal (non-carrier) mom. Sons? Daughters?</p><p>4. Type AB × type O. Possible kids?</p></div>
+<div class="ans">1. RW × WW → ½ roan, ½ white. &nbsp; 2. 1 red : 2 pink : 1 white. &nbsp; 3. Sons all normal (X from mom). Daughters all carriers. &nbsp; 4. ½ A, ½ B. Never AB or O.</div></div>
+<div class="foot">Unit 5 Heredity · page 4 · Campbell 14.3, 15.2, 15.5 · Non-Mendelian packet</div>
+</div>
+
+<!-- ================= PAGE 5 LINKAGE ================= -->
+<div class="page">
+<div class="hd"><div class="n">5</div><div class="t"><h1>Linked genes and recombination</h1><div class="q">Testcross gives four classes that are NOT 1 : 1 : 1 : 1. What does that tell you, and how far apart are the genes?</div></div><div class="tag">Independent assortment only works for genes on different chromosomes. Same chromosome = they travel together.</div></div>
+
+<div class="box"><h2><span class="b">1</span>Why linked genes break Mendel's ratio</h2><svg id="link"></svg></div>
+
+<div class="row">
+<div class="box" style="flex:1.45"><h2><span class="b">2</span>Morgan's flies: BbVv × bbvv (testcross)</h2>
+<svg id="bars"></svg></div>
+<div class="box k"><h2><span class="b">3</span>The recipe</h2>
+<ol><li>The <b>two biggest</b> classes = <b>parental</b> types (no crossover).</li>
+<li>The <b>two smallest</b> = <b>recombinants</b> (a crossover happened between the genes).</li>
+<li class="big">RF = recombinants ÷ total × 100</li>
+<li>1% = <b>1 map unit</b>.</li></ol>
+<div class="say">(206 + 185) ÷ 2300 = 391 ÷ 2300 = <b>17%</b> → the genes are 17 map units apart.</div></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">4</span>What the number means</h2><svg id="rfline"></svg>
+<p class="sm"><b>Farther apart = more room for a crossover between them = higher RF.</b> Max is 50%: at that point they look unlinked (far apart on one chromosome, or on different chromosomes).</p></div>
+<div class="box"><h2><span class="b">5</span>Build a map from three RFs</h2><svg id="map"></svg>
+<p class="sm">A–B 5, B–C 12, A–C 17. The <b>biggest</b> distance is the two <b>outside</b> genes, so B is in the middle. Check: 5 + 12 = 17.</p></div>
+</div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">6</span>Linking it to chi-square</h2>
+<p class="sm"><b>H₀:</b> the genes assort independently (expect 1:1:1:1, so e = total ÷ 4 each).</p>
+<p class="sm">Morgan: e = 575 each. χ² is huge → <b>reject</b> → "the genes do not assort independently. They are <b>linked</b> on the same chromosome."</p></div>
+<div class="box"><h2><span class="b">7</span>FRQ sentences</h2>
+<div class="say">"The parental phenotypes appear far more often than 25% each, so the genes are on the same chromosome and are inherited together."</div>
+<div class="say">"The recombinant offspring were produced by crossing over between the two genes during prophase I of meiosis."</div></div>
+<div class="box"><h2><span class="b">8</span>Traps</h2>
+<div class="trap">Linked ≠ sex-linked. Linked = two genes on the same chromosome. Sex-linked = one gene on the X.</div>
+<div class="trap">Recombinants are not "the dominant ones". They are whichever two classes are rarest.</div></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 5 · Campbell 15.3 · Day 11 linked genes</div>
+</div>
+
+<!-- ================= PAGE 6 PEDIGREES ================= -->
+<div class="page">
+<div class="hd"><div class="n">6</div><div class="t"><h1>Pedigrees: read the family, name the pattern</h1><div class="q">Is it dominant or recessive? Autosomal or X-linked? What is the chance the next child is affected?</div></div><div class="tag">Square = male. Circle = female. Filled = affected. Half-filled = carrier. Roman numerals = generation.</div></div>
+
+<div class="row">
+<div class="box"><h2><span class="b">A</span>Autosomal recessive</h2><svg id="pedAR"></svg>
+<p class="sm"><b>Clue:</b> two <u>unaffected</u> parents have an <u>affected</u> child. Skips generations. Both parents must be carriers (Aa).</p><p class="xs">Sickle cell, cystic fibrosis, Tay-Sachs.</p></div>
+<div class="box"><h2><span class="b">B</span>Autosomal dominant</h2><svg id="pedAD"></svg>
+<p class="sm"><b>Clue:</b> two <u>affected</u> parents have an <u>unaffected</u> child. Shows up every generation. Every affected person has an affected parent.</p><p class="xs">Huntington's, Li-Fraumeni.</p></div>
+<div class="box"><h2><span class="b">C</span>X-linked recessive</h2><svg id="pedXR"></svg>
+<p class="sm"><b>Clue:</b> mostly <u>males</u>. Passes through carrier mothers to sons. <u>Never father to son.</u></p><p class="xs">Colorblindness, hemophilia, Duchenne.</p></div>
+</div>
+
+<div class="box"><h2><span class="b">1</span>The decision path (do it in this order)</h2><svg id="flow"></svg></div>
+
+<div class="row">
+<div class="box k"><h2><span class="b">2</span>Then label genotypes, starting from the sure ones</h2>
+<ol><li><b>Recessive trait:</b> every affected person = <b>aa</b>. Sure thing.</li>
+<li>Every parent <i>and</i> every child of an aa person carries at least one <b>a</b>.</li>
+<li>Unaffected with an aa parent or aa child = <b>Aa</b>.</li>
+<li><b>Dominant trait:</b> every <i>un</i>affected person = <b>aa</b>. Affected with an unaffected parent or child = <b>Aa</b>.</li></ol></div>
+<div class="box"><h2><span class="b">3</span>The ⅔ trick (they love this one)</h2>
+<div class="row" style="align-items:center"><div style="flex:.8"><table class="pun"><tr><td class="x"></td><th>A</th><th>a</th></tr><tr><th>A</th><td>AA</td><td class="s2">Aa</td></tr><tr><th>a</th><td class="s2">Aa</td><td class="s4" style="text-decoration:line-through">aa</td></tr></table></div>
+<div class="sm">Parents Aa × Aa. Their child is <b>unaffected</b>. Chance that child is a carrier?<br>You know they are not aa, so cross it out. 3 boxes left, 2 are Aa → <b>⅔</b>, not ½.</div></div></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.3"><h2><span class="b">4</span>Chained probability</h2>
+<p class="sm"><b>A man whose sister has cystic fibrosis (parents unaffected) marries a known carrier. Chance their child has CF?</b></p>
+<p class="sm">P(he is Aa) = ⅔ &nbsp;×&nbsp; P(she is Aa) = 1 &nbsp;×&nbsp; P(aa child from Aa × Aa) = ¼ &nbsp;=&nbsp; <b>⅔ × ¼ = 1/6</b></p>
+<div class="say">Every "what is the chance" pedigree question = P(parent 1 carries it) × P(parent 2 carries it) × P(child gets both).</div></div>
+<div class="box g"><h2><span class="b">5</span>The diseases from class</h2>
+<table class="l"><tr><th>Disease</th><th>Pattern</th><th>What is wrong</th></tr>
+<tr><td>Sickle cell</td><td>auto. recessive</td><td>HBB gene, chr 11. One base swap → Glu becomes Val → hemoglobin clumps</td></tr>
+<tr><td>Huntington's</td><td>auto. dominant</td><td>too many CAG repeats, chr 4. Late onset, so passed on before symptoms</td></tr>
+<tr><td>Li-Fraumeni</td><td>auto. dominant</td><td>broken p53 tumor suppressor → cell cycle checkpoint fails → cancers</td></tr></table></div>
+</div>
+<div class="row">
+<div class="box"><h2><span class="b">6</span>Alexandria's family: why it "skipped"</h2><p class="sm">Great-grandfather had sickle cell (aa). All 6 of his kids were unaffected but <b>every one was a carrier (Aa)</b>. The allele was hidden, not gone. Mom is aa, dad must be Aa, so each child had a ½ chance. 2 of 4 affected fits.</p></div>
+<div class="box"><h2><span class="b">7</span>Sickle cell extras</h2><p class="sm">Heterozygotes (carriers) are <b>resistant to malaria</b> → allele stays common where malaria is. A new carrier with no family history = a new <b>mutation</b> in a parent's gamete.</p></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 6 · Day 7–9 · Mendel + pedigrees packet</div>
+</div>
+
+<!-- ================= PAGE 7 LAB + MUTATIONS ================= -->
+<div class="page">
+<div class="hd"><div class="n">7</div><div class="t"><h1>The DNA lab and chromosome errors</h1><div class="q">Read a gel and say the genotype. Look at a karyotype or sequence and say what went wrong.</div></div><div class="tag">PTC lab: copy the gene (PCR), cut it (restriction enzyme), sort the pieces by size (gel).</div></div>
+
+<div class="box"><h2><span class="b">1</span>The PTC lab in one picture</h2><svg id="lab"></svg></div>
+
+<div class="row">
+<div class="box" style="flex:1.25"><h2><span class="b">2</span>Reading the gel</h2><svg id="gel"></svg></div>
+<div class="box"><h2><span class="b">3</span>Why it works</h2>
+<ul class="sm"><li>DNA is <b>negative</b> (phosphates) → runs toward the <b>+</b> end.</li>
+<li><b>Small pieces move farther</b>. Big pieces get stuck in the gel pores.</li>
+<li>The <b>ladder</b> = pieces of known size, your ruler.</li>
+<li>The enzyme cuts only one allele (a single base difference, a <b>SNP</b>, creates or destroys the cut site).</li></ul>
+<table><tr><th>Bands</th><th>Genotype</th></tr><tr><td>150 + 100</td><td><b>TT</b> both copies cut</td></tr><tr><td>250 + 150 + 100</td><td><b>Tt</b> one cut, one not</td></tr><tr><td>250 only</td><td><b>tt</b> neither cut</td></tr></table>
+<div class="tip">3 bands = heterozygote. Always.</div></div>
+</div>
+
+<div class="row">
+<div class="box g"><h2><span class="b">4</span>PCR: 3 temperatures, repeat</h2><svg id="pcr"></svg>
+<p class="sm">Each cycle <b>doubles</b> the DNA: 2<sup>n</sup> copies. Needs template, 2 primers, Taq polymerase, nucleotides (dNTPs), buffer.</p></div>
+<div class="box"><h2><span class="b">5</span>Restriction enzymes</h2>
+<p class="sm">"Molecular scissors" from bacteria (defense against viruses). Each one cuts at <b>one specific palindromic sequence</b>.</p>
+<p class="c" style="font:700 10pt Menlo,monospace;margin:3px 0">5′ G|AATTC 3′<br>3′ CTTAA|G 5′</p>
+<p class="sm">Staggered cut → <b>sticky ends</b>. Ligase can glue matching sticky ends. Needs the right temperature (37 °C) and buffer pH: it is an enzyme (Unit 3).</p></div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1.2"><h2><span class="b">6</span>Mutations at the DNA level (point mutations)</h2>
+<table class="l"><tr><th>Type</th><th>What happens</th><th>Effect</th></tr>
+<tr><td><b>Substitution</b></td><td>one base swapped</td><td>changes 0 or 1 amino acid (sickle cell)</td></tr>
+<tr><td><b>Insertion</b></td><td>base added</td><td rowspan="2"><b>Frameshift</b>: every codon after it is misread. Usually much worse.</td></tr>
+<tr><td><b>Deletion</b></td><td>base removed</td></tr></table>
+<p class="sm" style="font-family:Menlo,monospace;font-size:7.6pt">AUG AAA CCU UCG → normal<br>AUG AAA <b>G</b>CU UCG → substitution, 1 codon changes<br>AUG AA<b>C</b> <u>CUU CG.</u> → deletion, all shift</p></div>
+<div class="box"><h2><span class="b">7</span>Mutations at the chromosome level</h2><svg id="chrmut"></svg></div>
+</div>
+
+<div class="row">
+<div class="box k"><h2><span class="b">8</span>Karyotype = photo of all the chromosomes, paired and sorted by size</h2>
+<p class="sm">Normal human: 46 = 22 pairs of autosomes + XX or XY. It shows <b>whole-chromosome</b> and big structural changes. It <b>cannot</b> show a point mutation.</p></div>
+<div class="box"><h2><span class="b">9</span>Aneuploidy (from nondisjunction, page 1)</h2>
+<table><tr><th>Karyotype</th><th>Name</th></tr><tr><td>47, three 21s</td><td>Trisomy 21, Down syndrome</td></tr><tr><td>47, XXY</td><td>Klinefelter (male)</td></tr><tr><td>45, X</td><td>Turner (female)</td></tr></table></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 7 · PTC lab, Li-Fraumeni gel, karyotypes (Day 3–6, 10, 12)</div>
+</div>
+
+<script>
+// ---------- HETEROZYGOTE PATTERNS ----------
+(function(){let s='';const W=760/4;
+function flower(cx,cy,fill,spots){let o='';for(let i=0;i<5;i++){const a=i*72*Math.PI/180;o+=`<circle cx="${cx+Math.sin(a)*8}" cy="${cy-Math.cos(a)*8}" r="7" fill="${fill}" stroke="#000" stroke-width="1.2"/>`;}
+ if(spots){for(let i=0;i<5;i++){const a=i*72*Math.PI/180;o+=`<circle cx="${cx+Math.sin(a)*8}" cy="${cy-Math.cos(a)*8}" r="3.4" fill="#000"/>`;}}
+ o+=`<circle cx="${cx}" cy="${cy}" r="3.5" fill="#fff" stroke="#000"/>`;return o;}
+const cols=[['Complete dominance','#000',0,'looks like one parent','Rr = red','3 : 1'],['Incomplete dominance','#999',0,'a BLEND, in between','red × white → pink','1 : 2 : 1'],['Codominance','#fff',1,'BOTH show, side by side','red + white → roan / spotted','1 : 2 : 1'],['Multiple alleles','#fff',0,'more than 2 alleles exist','ABO blood: Iᴬ, Iᴮ, i','depends']];
+cols.forEach((c,i)=>{const x=i*W;s+=`<rect x="${x+4}" y="2" width="${W-8}" height="20" rx="5" fill="#000"/>`+T(x+W/2,16,c[0],9.5,700).replace('<text','<text fill="#fff"');
+ if(i<3){s+=flower(x+30,52,'#000')+T(x+48,56,'×',11,700)+flower(x+66,52,'#fff')+arrow(x+86,52,x+104,52)+flower(x+128,52,c[1],c[2]);
+  s+=T(x+30,80,'RR',8)+T(x+66,80,'WW',8)+T(x+128,80,'heterozygote',8,700);}
+ else{s+=T(x+W/2,48,'A · B · AB · O',13,700)+T(x+W/2,64,'4 phenotypes from 3 alleles',8)+T(x+W/2,80,'each person still has only 2',8,700);}
+ s+=T(x+W/2,96,c[3],9,700)+T(x+W/2,108,c[4],8)+T(x+W/2,120,'Aa × Aa phenotypes: '+c[5],8);
+ if(i)s+=L(x,26,x,122,'dash');});
+put('hets','0 0 760 124',s);})();
+
+// ---------- EPISTASIS ----------
+(function(){let s='';
+function bx(x,y,w,h,t,f){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${f||'#fff'}" stroke="#000" stroke-width="1.3"/>`+T(x+w/2,y+h/2+3,t,8.5,700).replace('<text','<text fill="'+(f=='#000'?'#fff':'#000')+'"');}
+s+=bx(4,22,78,24,'Gene B: color')+T(43,58,'B_ black · bb brown',7.5);
+s+=arrow(84,34,118,34);
+s+=bx(120,22,104,24,'Gene E: deposit it?','#ddd')+T(172,58,'E_ yes · ee NO',7.5,700);
+s+=arrow(226,28,258,14)+arrow(226,40,258,54);
+s+=bx(260,2,84,22,'9 black','#000')+bx(260,26,84,0.1,'')+bx(260,44,84,22,'4 yellow (ee)');
+s+=bx(260,23,84,20,'3 brown','#999');
+put('epi','0 0 350 68',s);})();
+
+// ---------- POLYGENIC ----------
+(function(){let s='';const n=[1,6,15,20,15,6,1];const bw=34,x0=36,yb=74;
+n.forEach((v,i)=>{const h=v*3;const g=Math.round(255-i*38);s+=`<rect x="${x0+i*bw}" y="${yb-h}" width="${bw-4}" height="${h}" fill="rgb(${g},${g},${g})" stroke="#000" stroke-width="1.2"/>`+T(x0+i*bw+bw/2-2,yb-h-3,v,7.5);});
+s+=L(x0-6,yb,x0+7*bw+2,yb)+L(x0-6,yb,x0-6,6)+T(x0+3.5*bw,yb+12,'lightest  →  number of "dark" alleles (0 to 6)  →  darkest',8)+`<text x="14" y="42" font-size="8" text-anchor="middle" transform="rotate(-90 14 42)">number of people</text>`;
+s+=`<path d="M${x0-2},${yb-2} C${x0+60},${yb-4} ${x0+85},${yb-70} ${x0+3.5*bw-2},${yb-66} C${x0+155},${yb-70} ${x0+180},${yb-4} ${x0+7*bw-2},${yb-2}" class="dash"/>`;
+put('poly','0 0 300 90',s);})();
+
+// ---------- LINKAGE ----------
+(function(){let s='';
+function chrH(x,y,w,cls,labs){let o=`<rect x="${x}" y="${y-5}" width="${w}" height="10" rx="5" class="${cls}"/>`;labs.forEach(l=>{o+=`<rect x="${x+l[0]-7}" y="${y-8}" width="14" height="16" rx="3" fill="#fff" stroke="#000" stroke-width="1.2"/>`+T(x+l[0],y+4,l[1],9,700);});return o;}
+// left: unlinked
+s+=`<rect x="2" y="2" width="366" height="134" rx="8" fill="#fff" stroke="#000" stroke-width="1.2"/>`+T(185,18,'Genes on DIFFERENT chromosomes: independent',10,700);
+s+=chrH(20,40,70,'m',[[35,'A']])+chrH(20,58,70,'p',[[35,'a']])+chrH(110,40,46,'m',[[23,'B']])+chrH(110,58,46,'p',[[23,'b']]);
+s+=T(88,82,'AaBb parent',8)+arrow(166,49,196,49);
+['AB','Ab','aB','ab'].forEach((g,i)=>{s+=`<circle cx="${220+i*38}" cy="49" r="15" fill="#fff" stroke="#000" stroke-width="1.4"/>`+T(220+i*38,53,g,9.5,700)+T(220+i*38,78,'25%',8.5);});
+s+=T(185,104,'All four gametes equally likely.',9)+T(185,118,'Testcross → 1 : 1 : 1 : 1',10,700)+T(185,131,'(metaphase I: each pair faces a random way)',7.8);
+// right: linked
+s+=`<rect x="392" y="2" width="366" height="134" rx="8" fill="#eee" stroke="#000" stroke-width="1.2"/>`+T(575,18,'Genes on the SAME chromosome: linked',10,700);
+s+=chrH(410,40,120,'m',[[30,'A'],[92,'B']])+chrH(410,58,120,'p',[[30,'a'],[92,'b']]);
+s+=T(470,82,'AaBb parent: A rides with B, a with b',8)+arrow(540,49,566,49);
+[['AB',15,'many'],['ab',15,'many'],['Ab',9,'few'],['aB',9,'few']].forEach((g,i)=>{const cx=590+i*40;s+=`<circle cx="${cx}" cy="49" r="${g[1]}" fill="${i<2?'#000':'#fff'}" stroke="#000" stroke-width="1.4"/>`+T(cx,53,g[0],g[1]>10?9.5:7.5,700).replace('<text','<text fill="'+(i<2?'#fff':'#000')+'"')+T(cx,78,g[2],8.5);});
+s+=T(610,94,'parental',8,700)+T(690,94,'recombinant',8,700);
+s+=T(575,110,'Ab and aB only form if a crossover lands BETWEEN the genes.',8.6)+T(575,125,'Testcross → 2 big classes + 2 small classes',10,700);
+put('link','0 0 760 138',s);})();
+
+// ---------- BARS ----------
+(function(){let s='';const d=[['gray, normal','BbVv',965,1],['black, vestigial','bbvv',944,1],['gray, vestigial','Bbvv',206,0],['black, normal','bbVv',185,0]];
+const x0=44,yb=118,sc=0.098,bw=58,gap=30;
+[0,250,500,750,1000].forEach(v=>{const y=yb-v*sc;s+=L(x0,y,x0+4*(bw+gap),y,'dash').replace('stroke-width:1','')+T(x0-4,y+3,v,7.5,400,'end');});
+d.forEach((r,i)=>{const x=x0+14+i*(bw+gap),h=r[2]*sc;s+=`<rect x="${x}" y="${yb-h}" width="${bw}" height="${h}" fill="${r[3]?'#000':'url(#hat)'}" stroke="#000" stroke-width="1.3"/>`+T(x+bw/2,yb-h-4,r[2],9,700)+T(x+bw/2,yb+11,r[0],8,700)+T(x+bw/2,yb+21,r[1],7.5);});
+const ey=yb-575*sc;s+=`<line x1="${x0}" y1="${ey}" x2="${x0+4*(bw+gap)}" y2="${ey}" stroke="#000" stroke-width="1.8" stroke-dasharray="7 3"/>`+T(x0+4*(bw+gap)+2,ey-4,'expected if',7.5,400,'start')+T(x0+4*(bw+gap)+2,ey+6,'independent',7.5,400,'start')+T(x0+4*(bw+gap)+2,ey+16,'(575 each)',7.5,400,'start');
+s+=L(x0,yb,x0+4*(bw+gap),yb)+L(x0,yb,x0,10)+`<text x="12" y="64" font-size="8" text-anchor="middle" transform="rotate(-90 12 64)">number of offspring</text>`;
+s+=T(x0+14+bw+gap/2,8,'PARENTAL types (most common)',8.5,700)+T(x0+14+3*bw+2.5*gap,82,'RECOMBINANTS (rare)',8.5,700);
+put('bars','0 0 460 144',s);})();
+
+// ---------- RF LINE ----------
+(function(){let s='';const x0=20,x1=330,y=30;
+s+=`<defs></defs>`;for(let i=0;i<50;i++){const g=Math.round(40+i*4.2);s+=`<rect x="${x0+i*(x1-x0)/50}" y="${y-9}" width="${(x1-x0)/50+.5}" height="18" fill="rgb(${g},${g},${g})"/>`;}
+s+=`<rect x="${x0}" y="${y-9}" width="${x1-x0}" height="18" fill="none" stroke="#000" stroke-width="1.3"/>`;
+[[0,'0%'],[17,'17%'],[50,'50%']].forEach(v=>{const x=x0+(x1-x0)*v[0]/50;s+=L(x,y+9,x,y+15)+T(x,y+25,v[0]==17?'17% (Morgan)':v[1],8,700);});
+s+=T(x0,y-14,'tightly linked',8,700,'start')+T(x1,y-14,'acts independent',8,700,'end')+T((x0+x1)/2,y-14,'linked, some crossing over',8);
+put('rfline','0 4 350 54',s);})();
+
+// ---------- MAP ----------
+(function(){let s='';const x0=30,sc=16,y=26;
+s+=`<rect x="${x0-8}" y="${y-5}" width="${17*sc+16}" height="10" rx="5" class="m"/>`;
+[[0,'A'],[5,'B'],[17,'C']].forEach(g=>{const x=x0+g[0]*sc;s+=`<rect x="${x-8}" y="${y-10}" width="16" height="20" rx="3" fill="#fff" stroke="#000" stroke-width="1.4"/>`+T(x,y+4,g[1],10,700);});
+function br(a,b,yy,t){const xa=x0+a*sc,xb=x0+b*sc;return L(xa,yy-4,xa,yy)+L(xa,yy,xb,yy)+L(xb,yy-4,xb,yy)+T((xa+xb)/2,yy+10,t,8.5,700);}
+s+=br(0,5,y+16,'5')+br(5,17,y+16,'12')+br(0,17,y+34,'17 map units');
+put('map','0 6 350 66',s);})();
+
+// ---------- PEDIGREES ----------
+(function(){
+let s=fam(60,110,20,{s:'M',f:.5},{s:'F',f:.5},[{x:40,s:'F',f:1},{x:85,s:'M',f:0},{x:130,s:'F',f:.5}]);
+s+=T(8,24,'I',9,700,'start')+T(8,70,'II',9,700,'start')+T(165,22,'Aa × Aa',8,700)+T(165,62,'aa',8,700).replace('x="165"','x="40"').replace('y="62"','y="90"');
+put('pedAR','0 4 200 92',s);
+s=fam(60,110,20,{s:'M',f:1},{s:'F',f:1},[{x:40,s:'M',f:1},{x:85,s:'F',f:0},{x:130,s:'M',f:1}]);
+s+=T(8,24,'I',9,700,'start')+T(8,70,'II',9,700,'start')+T(165,22,'Aa × Aa',8,700)+T(85,90,'aa',8,700);
+put('pedAD','0 4 200 92',s);
+s=fam(50,96,16,{s:'M',f:0},{s:'F',f:.5},[{x:30,s:'M',f:1},{x:73,s:'M',f:0},{x:116,s:'F',f:.5,skip:1}],40);
+s+=fam(116,160,56,{s:'F',f:.5},{s:'M',f:0},[{x:116,s:'M',f:1},{x:160,s:'F',f:0}],40);
+s+=T(6,20,'I',9,700,'start')+T(6,60,'II',9,700,'start')+T(6,100,'III',9,700,'start');
+put('pedXR','0 2 200 112',s);
+})();
+
+// ---------- FLOW ----------
+(function(){let s='';
+function bx(x,y,w,h,lines,f){let o=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${f||'#fff'}" stroke="#000" stroke-width="1.4"/>`;const col=f=='#000'?'#fff':'#000';lines.forEach((t,i)=>{o+=T(x+w/2,y+h/2+3+(i-(lines.length-1)/2)*11,t,8.6,i==0?700:400).replace('<text','<text fill="'+col+'"');});return o;}
+s+=bx(2,30,150,46,['Q1. Do two UNAFFECTED','parents have an','affected child?'],'#ddd');
+s+=arrow(152,42,196,22)+T(170,24,'yes',8,700)+arrow(152,64,196,88)+T(170,88,'no',8,700);
+s+=bx(198,4,96,34,['RECESSIVE'],'#000');
+s+=bx(198,72,150,40,['Q1b. Two AFFECTED parents','with an unaffected child?']);
+s+=arrow(348,92,384,92)+T(366,88,'yes',8,700)+bx(386,76,90,32,['DOMINANT'],'#000');
+s+=arrow(294,21,338,21);
+s+=bx(340,2,190,40,['Q2. Affected DAUGHTER with','an unaffected father?'],'#ddd');
+s+=arrow(530,14,566,10)+T(548,7,'yes',8,700)+bx(568,0,186,24,['AUTOSOMAL recessive']);
+s+=arrow(530,32,566,42)+T(546,46,'no',8,700)+bx(568,30,186,36,['mostly males, no father→son?','then X-LINKED recessive']);
+s+=arrow(476,92,512,92)+bx(514,74,240,38,['Affected father with an unaffected','daughter or affected son → AUTOSOMAL dominant']);
+put('flow','0 -2 760 118',s);})();
+
+// ---------- LAB FLOW ----------
+(function(){let s='';
+function step(x,n,t,sub){let o=`<rect x="${x}" y="6" width="170" height="74" rx="8" fill="#fff" stroke="#000" stroke-width="1.4"/><circle cx="${x+16}" cy="22" r="10" fill="#000"/>`+T(x+16,26,n,10,700).replace('<text','<text fill="#fff"')+T(x+96,26,t,9.5,700);sub.forEach((q,i)=>o+=T(x+85,44+i*11,q,7.8));return o;}
+s+=step(2,1,'Extract DNA',['cheek cells + buffer','heat to burst cells open','']);
+s+=arrow(174,43,194,43)+step(196,2,'PCR',['copy ONE ~250 bp piece of','the TAS2R38 gene','billions of copies']);
+s+=arrow(368,43,388,43)+step(390,3,'Restriction digest',['enzyme cuts the piece ONLY','if the allele has its cut site','250 → 150 + 100']);
+s+=arrow(562,43,582,43)+step(584,4,'Gel electrophoresis',['sort the pieces by size','read the band pattern','= your genotype']);
+put('lab','0 2 760 82',s);})();
+
+// ---------- GEL ----------
+(function(){let s='';const gx=70,gy=14,gw=250,gh=126;
+s+=`<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="4" fill="#e4e4e4" stroke="#000" stroke-width="1.5"/>`;
+const Y=bp=>gy+16+ (Math.log(500)-Math.log(bp))/(Math.log(500)-Math.log(50))*(gh-28);
+const lanes=[['Ladder',[500,400,300,250,200,150,100,50]],['TT',[150,100]],['Tt',[250,150,100]],['tt',[250]]];
+lanes.forEach((l,i)=>{const x=gx+22+i*60;s+=`<rect x="${x}" y="${gy+4}" width="36" height="6" fill="#fff" stroke="#000"/>`+T(x+18,gy-3,l[0],9,700);
+ l[1].forEach(bp=>{s+=`<rect x="${x+2}" y="${Y(bp)-2}" width="32" height="${i?4.5:2.5}" rx="1" fill="#000"/>`;if(!i)s+=T(gx-4,Y(bp)+3,bp,7.5,400,'end');});});
+s+=T(gx-30,gy+gh/2,'bp',8,700);
+s+=T(gx+gw+12,gy+12,'−',16,700,'start')+T(gx+gw+30,gy+12,'wells (start)',8,400,'start')+T(gx+gw+12,gy+gh-2,'+',14,700,'start');
+s+=arrow(gx+gw+18,gy+24,gx+gw+18,gy+gh-18)+`<text x="${gx+gw+30}" y="${gy+gh/2}" font-size="8">DNA moves this way</text><text x="${gx+gw+30}" y="${gy+gh/2+11}" font-size="8">small = far</text>`;
+put('gel','0 0 440 146',s);})();
+
+// ---------- PCR ----------
+(function(){let s='';const x0=40,yb=78;const Y=t=>yb-(t-40)*1.05;
+s+=L(x0,yb,330,yb)+L(x0,yb,x0,8);[57,72,94].forEach(t=>{s+=T(x0-4,Y(t)+3,t+'°',7.5,400,'end')+L(x0,Y(t),330,Y(t),'dash');});
+const pts=[[x0,Y(72)],[60,Y(94)],[110,Y(94)],[130,Y(57)],[180,Y(57)],[200,Y(72)],[260,Y(72)],[280,Y(94)],[320,Y(94)]];
+s+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#000" stroke-width="2.4"/>`;
+s+=T(85,Y(94)-5,'1 Denature',8.5,700)+T(85,Y(94)+11,'strands separate',7.2);
+s+=T(155,Y(57)-5,'2 Anneal',8.5,700)+T(155,Y(57)+11,'primers stick',7.2);
+s+=T(230,Y(72)-5,'3 Extend',8.5,700)+T(230,Y(72)+11,'Taq builds new strand',7.2);
+s+=T(185,yb+11,'time → (one cycle, then repeat ~30 times)',7.8);
+put('pcr','0 0 340 92',s);})();
+
+// ---------- CHROMOSOME MUTATIONS ----------
+(function(){let s='';
+function seg(x,y,str,hi){let o='';[...str].forEach((c,i)=>{const h=hi&&hi.includes(i);o+=`<rect x="${x+i*17}" y="${y}" width="17" height="15" fill="${h?'#000':'#fff'}" stroke="#000" stroke-width="1.1"/>`+T(x+i*17+8.5,y+11,c,8.5,700).replace('<text','<text fill="'+(h?'#fff':'#000')+'"');});return o;}
+const rows=[['Normal','ABCDEF',[]],['Deletion','ABEF',[],'C, D lost'],['Duplication','ABCDCDEF',[4,5],'C, D repeated'],['Inversion','ABDCEF',[2,3],'C, D flipped'],['Translocation','ABCDXY',[4,5],'piece from another chromosome']];
+rows.forEach((r,i)=>{const y=2+i*20;s+=T(72,y+11,r[0],8.6,700,'end')+seg(78,y,r[1],r[2]);if(r[3])s+=T(78+r[1].length*17+6,y+11,r[3],7.6,400,'start');});
+put('chrmut','0 0 330 102',s);})();
+</script>
+
+
+<!-- ================= PAGE 8 FRQ ================= -->
+<div class="page">
+<div class="hd"><div class="n">8</div><div class="t"><h1>FRQ playbook: graphs, tables, and the words that score</h1><div class="q">You know the biology. This page is how to turn it into points.</div></div><div class="tag">Each point = one specific thing the grader is hunting for. Answer the verb, nothing more.</div></div>
+
+<div class="row">
+<div class="box" style="flex:1.35"><h2><span class="b">1</span>A graph that gets every point</h2><svg id="graph"></svg></div>
+<div class="box k"><h2><span class="b">2</span>Graph checklist</h2>
+<ol><li><b>Right type</b> (see 3).</li><li><b>Both axes labeled, with units.</b></li><li><b>Even scale</b>: equal steps, uses most of the grid, starts at a sensible number.</li><li>X = what was <b>changed</b> (independent). Y = what was <b>measured</b> (dependent).</li><li><b>Plot every point</b> exactly.</li><li><b>Error bars</b> if they give SEM: mean ± 2 × SEM.</li><li>Two data sets → a <b>key</b>.</li></ol></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">3</span>Which graph?</h2><svg id="gtypes"></svg></div>
+<div class="box g" style="flex:.8"><h2><span class="b">4</span>Error bars decide "significant"</h2><svg id="ebars"></svg>
+<p class="sm"><b>Overlap</b> → no significant difference.<br><b>No overlap</b> → the difference is significant.</p>
+<div class="say sm">"The ±2 SEM error bars of A and B do not overlap, so the difference is statistically significant."</div></div>
+</div>
+
+<div class="box"><h2><span class="b">5</span>Answer the verb</h2>
+<table class="l"><tr><th style="width:15%">Verb</th><th style="width:37%">What they want</th><th>Unit 5 example</th></tr>
+<tr><td><b>Identify / State</b></td><td>Just name it. One phrase. No explaining.</td><td>"Autosomal recessive."</td></tr>
+<tr><td><b>Describe</b></td><td>Say what it is or what happens.</td><td>"Homologous chromosomes pair up and exchange segments."</td></tr>
+<tr><td><b>Explain</b></td><td>Cause → effect. Must contain <b>because</b> / <b>so</b> / <b>which causes</b>.</td><td>"Males show X-linked recessive traits more often <b>because</b> they have only one X, so one recessive allele is expressed."</td></tr>
+<tr><td><b>Calculate</b></td><td>Show the setup and the number.</td><td>"RF = 391/2300 × 100 = 17%"</td></tr>
+<tr><td><b>Predict</b></td><td>State the outcome. Add a reason only if asked to justify.</td><td>"The gamete would have n + 1 chromosomes."</td></tr>
+<tr><td><b>Justify / Support</b></td><td>Evidence from <i>their</i> data + the biology that links it to the claim.</td><td>"…because 2 unaffected parents (I-1, I-2) have an affected child (II-3)."</td></tr>
+<tr><td><b>State the null hypothesis</b></td><td>"No difference / no effect."</td><td>"There is no significant difference between the observed and expected phenotype counts."</td></tr></table></div>
+
+<div class="row">
+<div class="box"><h2><span class="b">6</span>Claim → Evidence → Reasoning</h2>
+<p class="sm"><b>Claim:</b> one sentence that answers the question.<br><b>Evidence:</b> a number or observation <i>from the prompt</i>.<br><b>Reasoning:</b> the biology rule that connects them.</p>
+<div class="say sm">"The genes are linked <i>(claim)</i>. Parental phenotypes made up 83% of offspring instead of the 50% expected <i>(evidence)</i>. Genes on the same chromosome are inherited together unless crossing over separates them <i>(reasoning)</i>."</div></div>
+<div class="box"><h2><span class="b">7</span>Experiment words</h2>
+<table class="l"><tr><td><b>Independent variable</b></td><td>what the scientist changes</td></tr><tr><td><b>Dependent variable</b></td><td>what gets measured</td></tr><tr><td><b>Control group</b></td><td>no treatment, the baseline to compare with</td></tr><tr><td><b>Constants</b></td><td>kept the same so only one thing differs</td></tr><tr><td><b>Sample size / trials</b></td><td>bigger = more reliable</td></tr></table></div>
+<div class="box"><h2><span class="b">8</span>Where points get lost</h2>
+<div class="trap">Explaining with no "because".</div><div class="trap">Axis label with no units.</div><div class="trap">Using percents as e in chi-square.</div><div class="trap">"Accept the null".</div><div class="trap">Not quoting their data.</div></div>
+</div>
+<div class="foot">Unit 5 Heredity · page 8 · FRQ skills</div>
+</div>
+
+<!-- ================= PAGE 9 PRACTICE ================= -->
+<div class="page">
+<div class="hd"><div class="n">9</div><div class="t"><h1>Self-test: 12 questions, one of each kind</h1><div class="q">Cover the answer strip at the bottom. Do them on paper. Check. Anything you miss, go back to that page.</div></div><div class="tag">If you can do all 12, you can do the test.</div></div>
+
+<div class="row">
+<div class="box"><h2><span class="b">1</span>Meiosis <span class="xs">(p.1)</span></h2><p class="sm">An organism has 2n = 8. (a) How many chromosomes are in a gamete? (b) How many different gametes can independent assortment alone make? (c) In which phase do homologs separate?</p></div>
+<div class="box"><h2><span class="b">2</span>Probability <span class="xs">(p.2)</span></h2><p class="sm">AaBbCc × AaBbCc. What fraction of offspring are dominant for A, dominant for B, and recessive for c?</p></div>
+<div class="box"><h2><span class="b">3</span>Working backwards <span class="xs">(p.2)</span></h2><p class="sm">A tall plant × a dwarf plant gives 52 tall and 48 dwarf. Tall is dominant. Give both parent genotypes.</p></div>
+</div>
+
+<div class="box"><h2><span class="b">4</span>Chi-square <span class="xs">(p.3)</span></h2>
+<div class="row" style="align-items:center"><div class="sm">Corn: purple (P) is dominant to yellow (p). An ear from a Pp × Pp cross has <b>381 purple</b> and <b>119 yellow</b> kernels. (a) State H₀. (b) Fill in the table. (c) df and critical value? (d) Conclusion sentence.</div>
+<div style="flex:1.2"><table><tr><th>Phenotype</th><th>o</th><th>e</th><th>o − e</th><th>(o − e)²</th><th>(o − e)²/e</th></tr><tr><td>Purple</td><td>381</td><td>&nbsp;</td><td></td><td></td><td></td></tr><tr><td>Yellow</td><td>119</td><td>&nbsp;</td><td></td><td></td><td></td></tr><tr><th>Total</th><th>500</th><th></th><th colspan="2"></th><th>χ² =</th></tr></table></div></div></div>
+
+<div class="row">
+<div class="box"><h2><span class="b">5</span>Linkage <span class="xs">(p.5)</span></h2>
+<p class="sm">Testcross AaBb × aabb gives:</p>
+<table><tr><th>AaBb</th><th>aabb</th><th>Aabb</th><th>aaBb</th></tr><tr><td>420</td><td>410</td><td>90</td><td>80</td></tr></table>
+<p class="sm">(a) Linked? How do you know? (b) Recombination frequency? (c) Map distance?</p></div>
+<div class="box"><h2><span class="b">6</span>Pedigree <span class="xs">(p.6)</span></h2><svg id="pq"></svg>
+<p class="sm">(a) Mode of inheritance, with evidence. (b) Genotypes of I-1 and I-2. (c) Chance II-2 is a carrier. (d) Chance the next child is affected.</p></div>
+<div class="box"><h2><span class="b">7</span>Gel <span class="xs">(p.7)</span></h2><svg id="gq"></svg>
+<p class="sm">PTC lab. Uncut = 250 bp, the T allele is cut into 150 + 100. Genotype of each student?</p></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">8</span>Sex-linked <span class="xs">(p.4)</span></h2><p class="sm">A colorblind woman has children with a man with normal vision. What fraction of sons are colorblind? Of daughters? Explain why they differ.</p></div>
+<div class="box"><h2><span class="b">9</span>Non-Mendelian <span class="xs">(p.4)</span></h2><p class="sm">Name the pattern: (a) red × white → pink. (b) dihybrid cross gives 9 : 3 : 4. (c) one mutation causes anemia, pain, and spleen damage. (d) a trait passes from mothers to all children, never from fathers.</p></div>
+<div class="box"><h2><span class="b">10</span>Karyotype <span class="xs">(p.7, p.1)</span></h2><p class="sm">A karyotype shows 47 chromosomes with three copies of chromosome 21. (a) Name the type of error. (b) Explain how it happened in meiosis.</p></div>
+</div>
+
+<div class="row">
+<div class="box"><h2><span class="b">11</span>Explain <span class="xs">(p.1)</span></h2><p class="sm">Explain how crossing over increases genetic variation. Include when it happens and between what.</p></div>
+<div class="box"><h2><span class="b">12</span>Mutation <span class="xs">(p.7)</span></h2><p class="sm">Predict which is likely to change the protein more: a substitution of one base, or a deletion of one base near the start of the gene. Justify.</p></div>
+</div>
+
+<div class="box g"><h2>Answers</h2><div class="xs" style="columns:2;column-gap:14px;font-size:7.7pt;line-height:1.28">
+<p><b>1.</b> (a) 4. (b) 2⁴ = 16. (c) Anaphase I.</p>
+<p><b>2.</b> ¾ × ¾ × ¼ = <b>9/64</b>.</p>
+<p><b>3.</b> 1:1 ratio → <b>Tt × tt</b>.</p>
+<p><b>4.</b> (a) No significant difference between observed and expected (3:1). Differences are due to chance. (b) e = 375 and 125. o − e = +6, −6. 36/375 = 0.096, 36/125 = 0.288. <b>χ² = 0.38</b>. (c) df = 1, critical 3.84. (d) 0.38 &lt; 3.84, fail to reject H₀. The data fit a 3:1 ratio.</p>
+<p><b>5.</b> (a) Yes. Not 1:1:1:1: two big parental classes, two small recombinant classes. (b) (90 + 80)/1000 = <b>17%</b>. (c) 17 map units.</p>
+<p><b>6.</b> (a) Autosomal recessive: unaffected parents have an affected child, and the affected daughter has an unaffected father so it is not X-linked. (b) Both Aa. (c) ⅔. (d) ¼.</p>
+<p><b>7.</b> S1 = tt (250 only). S2 = Tt (3 bands). S3 = TT (150 + 100).</p>
+<p><b>8.</b> X<sup>c</sup>X<sup>c</sup> × X<sup>C</sup>Y. <b>All sons</b> colorblind, <b>no daughters</b> (all carriers). Sons get their only X from mom. Daughters also get dad's normal X.</p>
+<p><b>9.</b> (a) Incomplete dominance. (b) Epistasis. (c) Pleiotropy. (d) Mitochondrial (non-nuclear) inheritance.</p>
+<p><b>10.</b> (a) Aneuploidy: trisomy 21. (b) Nondisjunction: chromosome 21 homologs (meiosis I) or sisters (meiosis II) failed to separate, making an n + 1 gamete, which was fertilized by a normal gamete → 2n + 1.</p>
+<p><b>11.</b> In prophase I, non-sister chromatids of homologous chromosomes exchange segments. This makes recombinant chromatids with new combinations of maternal and paternal alleles, so the gametes differ from each other and from the parent.</p>
+<p><b>12.</b> The deletion. It causes a frameshift, so every codon after it is read wrong and most of the amino acids change (often an early stop). A substitution changes at most one amino acid.</p></div></div>
+<div class="foot">Unit 5 Heredity · page 9 · self-test</div>
+</div>
+
+<script>
+// ---------- GRAPH ANATOMY ----------
+(function(){let s='';const x0=70,yb=150,sc=1.25,bw=56;
+[0,20,40,60,80,100].forEach(v=>{const y=yb-v*sc;s+=L(x0-4,y,x0,y)+T(x0-7,y+3,v,8,400,'end')+(v?L(x0,y,330,y,'dash').replace('class="dash"','stroke="#bbb" stroke-width=".7"'):'');});
+const d=[['Control',38,6,'#fff'],['Drug A',46,7,'#bbb'],['Drug B',82,6,'#000']];
+d.forEach((r,i)=>{const x=x0+26+i*86,h=r[1]*sc;s+=`<rect x="${x}" y="${yb-h}" width="${bw}" height="${h}" fill="${r[3]}" stroke="#000" stroke-width="1.4"/>`;const cx=x+bw/2,e=r[2]*sc;s+=`<g stroke="${i==2?'#000':'#000'}" stroke-width="1.6">${L(cx,yb-h-e,cx,yb-h+e).replace('class="ln"','')}${L(cx-7,yb-h-e,cx+7,yb-h-e).replace('class="ln"','')}${L(cx-7,yb-h+e,cx+7,yb-h+e).replace('class="ln"','')}</g>`;
+ if(i==2)s+=`<line x1="${cx}" y1="${yb-h}" x2="${cx}" y2="${yb-h+e}" stroke="#fff" stroke-width="1.6"/><line x1="${cx-7}" y1="${yb-h+e}" x2="${cx+7}" y2="${yb-h+e}" stroke="#fff" stroke-width="1.6"/>`;
+ s+=T(cx,yb+12,r[0],9,700);});
+s+=L(x0,yb,330,yb)+L(x0,yb,x0,18);
+s+=T(200,yb+28,'Treatment group',9.5,700)+`<text x="22" y="86" font-size="9.5" font-weight="700" text-anchor="middle" transform="rotate(-90 22 86)">Cells in mitosis (%)</text>`;
+function note(x,y,t,tx,ty){return `<rect x="${x}" y="${y-10}" width="${t.length*4.5+10}" height="14" rx="4" fill="#fff" stroke="#000" stroke-dasharray="3 2"/>`+T(x+5,y,t,7.8,700,'start')+(tx?arrow(x,y-3,tx,ty):'');}
+s+=note(340,34,'error bars = mean ± 2 SEM',304,46);
+s+=note(340,62,'bar graph: the groups are categories');
+s+=note(340,86,'Drug A overlaps control: NOT significant');
+s+=note(340,110,'Drug B does not overlap: significant');
+s+=note(340,134,'both axes labeled, y has UNITS (%)');
+s+=note(340,158,'even steps on the y axis (0, 20, 40...)');
+put('graph','0 0 520 184',s);})();
+
+// ---------- GRAPH TYPES ----------
+(function(){let s='';const W=120;
+function fr(i,t,u){const x=i*W;return `<rect x="${x+4}" y="2" width="${W-8}" height="66" rx="5" fill="#fff" stroke="#000" stroke-width="1.2"/>`+L(x+16,58,x+W-14,58)+L(x+16,58,x+16,10)+T(x+W/2,80,t,9,700)+T(x+W/2,91,u[0],7.6)+T(x+W/2,101,u[1]||'',7.6);}
+s+=fr(0,'BAR',['categories / groups','(genotypes, treatments)']);[30,44,22].forEach((h,i)=>s+=`<rect x="${26+i*26}" y="${58-h}" width="18" height="${h}" fill="${['#000','#999','#fff'][i]}" stroke="#000"/>`);
+s+=fr(1,'LINE',['change over time or','a continuous x (temp, pH)']);s+=`<polyline points="${[[140,52],[160,40],[180,36],[200,22],[222,16]].map(p=>p.join(',')).join(' ')}" fill="none" stroke="#000" stroke-width="2"/>`;[[140,52],[160,40],[180,36],[200,22],[222,16]].forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="2.6"/>`);
+s+=fr(2,'SCATTER',['do two measurements','go together? (add trend line)']);[[262,50],[270,42],[281,46],[290,34],[300,36],[310,24],[322,26],[334,16]].forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="2.6"/>`);s+=L(258,52,340,14,'dash');
+s+=fr(3,'HISTOGRAM',['how one measurement is','spread out (polygenic!)']);[6,16,30,40,28,14,5].forEach((h,i)=>s+=`<rect x="${380+i*11}" y="${58-h}" width="11" height="${h}" fill="#bbb" stroke="#000"/>`);
+put('gtypes','0 0 480 104',s);})();
+
+// ---------- ERROR BARS ----------
+(function(){let s='';
+function pt(x,y,e,f){return L(x,y-e,x,y+e)+L(x-6,y-e,x+6,y-e)+L(x-6,y+e,x+6,y+e)+`<circle cx="${x}" cy="${y}" r="4.5" fill="${f}" stroke="#000" stroke-width="1.4"/>`;}
+s+=`<rect x="2" y="2" width="126" height="76" rx="6" fill="#fff" stroke="#000"/>`+pt(42,44,16,'#000')+pt(88,34,16,'#fff')+`<rect x="20" y="28" width="90" height="22" fill="url(#hat)" opacity=".35"/>`+T(65,72,'OVERLAP',8.5,700);
+s+=`<rect x="140" y="2" width="126" height="76" rx="6" fill="#fff" stroke="#000"/>`+pt(180,56,10,'#000')+pt(226,22,10,'#fff')+L(158,39,248,39,'dash')+T(203,72,'NO OVERLAP',8.5,700);
+put('ebars','0 0 268 80',s);})();
+
+// ---------- PRACTICE PEDIGREE ----------
+(function(){let s=fam(70,130,18,{s:'M',f:0,lab:''},{s:'F',f:0},[{x:50,s:'M',f:0},{x:100,s:'F',f:0},{x:150,s:'F',f:1}],44);
+s+=T(70,8,'1',8)+T(130,8,'2',8)+T(50,82,'1',8)+T(100,82,'2',8)+T(150,82,'3',8)+T(20,22,'I',9,700)+T(20,66,'II',9,700);
+put('pq','0 0 200 86',s);})();
+
+// ---------- PRACTICE GEL ----------
+(function(){let s='';const gx=44,gy=12,gw=176,gh=82;s+=`<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="4" fill="#e4e4e4" stroke="#000" stroke-width="1.4"/>`;
+const Y=bp=>gy+12+(Math.log(400)-Math.log(bp))/(Math.log(400)-Math.log(60))*(gh-20);
+[['Ladder',[300,250,200,150,100]],['S1',[250]],['S2',[250,150,100]],['S3',[150,100]]].forEach((l,i)=>{const x=gx+10+i*42;s+=T(x+16,gy-3,l[0],8,700);l[1].forEach(bp=>{s+=`<rect x="${x}" y="${Y(bp)-2}" width="32" height="${i?4:2.4}" fill="#000"/>`;if(!i)s+=T(gx-4,Y(bp)+3,bp,7,400,'end');});});
+put('gq','0 0 230 98',s);})();
+</script>
+<div class="op">
+<div class="page">
+<div class="hd"><div class="n" style="font-size:15pt">UNIT 5</div><div class="t"><h1>Heredity: the whole unit on one page</h1><div class="q">Meiosis makes varied gametes → Mendel predicts the offspring → chi-square checks the prediction → exceptions explain the misses.</div></div></div>
+
+<div class="box"><svg id="strip"></svg></div>
+
+<div class="row" style="flex:1;align-items:stretch">
+<div class="col">
+ <div class="box g"><h2>Meiosis</h2>
+ <ul><li><b>Copy once, divide twice.</b> 2n → n, 4 different gametes.</li><li><b>I: homologs</b> separate. <b>II: sisters</b> separate.</li><li>Variation: <b>crossing over</b> (prophase I), <b>independent assortment</b> (metaphase I, 2<sup>n</sup>), <b>random fertilization</b>.</li><li><b>Segregation</b> = anaphase I. <b>Indep. assortment</b> = metaphase I.</li><li><b>Nondisjunction</b> → n+1 / n−1 gametes → trisomy (Down, 21) or monosomy.</li><li>Mitosis: 1 division, 2 identical diploid cells.</li></ul></div>
+ <div class="box"><h2>Mendel + probability</h2>
+ <table><tr><th>Cross</th><th>Phenotypes</th></tr><tr><td>Aa × Aa</td><td><b>3 : 1</b> (geno 1:2:1)</td></tr><tr><td>Aa × aa (testcross)</td><td><b>1 : 1</b></td></tr><tr><td>AaBb × AaBb</td><td><b>9 : 3 : 3 : 1</b></td></tr><tr><td>AaBb × aabb</td><td><b>1 : 1 : 1 : 1</b></td></tr></table>
+ <p><b>AND → multiply. OR → add.</b> Do each gene alone, then multiply: P(A_bb) from AaBb × AaBb = ¾ × ¼ = 3/16.</p>
+ <p>Gamete types = 2<sup>(# heterozygous genes)</sup>. Unaffected child of Aa × Aa is a carrier with P = <b>⅔</b>.</p></div>
+ <div class="box k"><h2>Chi-square</h2>
+ <p class="c" style="font:700 13pt Georgia,serif">χ² = Σ (o − e)² / e</p>
+ <ol><li><b>H₀:</b> no significant difference between observed and expected. Chance only.</li><li>e = total × fraction (<b>counts</b>).</li><li>df = categories − 1.</li><li>Critical (p = 0.05): df1 <b>3.84</b>, df2 <b>5.99</b>, df3 <b>7.81</b>.</li><li>χ² <b>&lt;</b> critical → <b>fail to reject</b> (fits). χ² <b>&gt;</b> critical → <b>reject</b> (linked, lethal, not Mendelian).</li></ol></div>
+</div>
+
+<div class="col">
+ <div class="box"><h2>Non-Mendelian</h2>
+ <table class="l"><tr><td><b>Incomplete dom.</b></td><td>het = blend (pink). 1:2:1</td></tr><tr><td><b>Codominance</b></td><td>het shows both (roan, AB blood)</td></tr><tr><td><b>Multiple alleles</b></td><td>ABO: I<sup>A</sup>, I<sup>B</sup>, i. O = ii</td></tr><tr><td><b>Epistasis</b></td><td>one gene masks another. 9:3:4</td></tr><tr><td><b>Polygenic</b></td><td>many genes → 1 trait, bell curve</td></tr><tr><td><b>Pleiotropy</b></td><td>1 gene → many traits (sickle cell)</td></tr><tr><td><b>Sex-linked</b></td><td>on X. Males show it with 1 allele. Mom → sons</td></tr><tr><td><b>X-inactivation</b></td><td>one X off per cell. Calico mosaic</td></tr><tr><td><b>Mitochondrial</b></td><td>from mom only, to all kids</td></tr><tr><td><b>Environment</b></td><td>same genotype, different phenotype (hydrangea pH, Siamese cold)</td></tr></table></div>
+ <div class="box g"><h2>Linked genes</h2><svg id="lk"></svg>
+ <p>Same chromosome → inherited together → testcross is <b>not</b> 1:1:1:1.</p>
+ <p><b>RF = recombinants (2 smallest classes) ÷ total × 100.</b> 1% = 1 map unit. Farther apart → more crossing over. Max 50% (= looks independent).</p></div>
+ <div class="box"><h2>DNA lab</h2>
+ <p><b>PCR</b> copies one piece: 94° denature → 57° primers anneal → 72° Taq extends. Doubles each cycle.</p>
+ <p><b>Restriction enzyme</b> cuts at one palindromic site. A SNP can remove the site.</p>
+ <p><b>Gel:</b> DNA is −, runs to +. <b>Small goes far.</b> Ladder = ruler. 1 band (uncut) or 2 bands (cut) = homozygous. <b>3 bands = heterozygous.</b></p></div>
+</div>
+
+<div class="col">
+ <div class="box"><h2>Pedigrees</h2><svg id="pd"></svg>
+ <ul><li>Unaffected × unaffected → affected child = <b>recessive</b>.</li><li>Affected × affected → unaffected child = <b>dominant</b>.</li><li>Mostly males, never father → son = <b>X-linked recessive</b>.</li><li>Affected daughter with unaffected dad = <b>autosomal</b> recessive.</li></ul>
+ <p class="sm">Sickle cell AR (HBB, Glu→Val, carriers resist malaria). Huntington's AD (CAG repeats). Li-Fraumeni AD (p53).</p></div>
+ <div class="box g"><h2>Mutations + karyotypes</h2>
+ <p><b>Point:</b> substitution (≤ 1 amino acid) vs insertion / deletion (<b>frameshift</b>, everything after changes).</p>
+ <p><b>Chromosome:</b> deletion, duplication, inversion, translocation.</p>
+ <p><b>Aneuploidy:</b> wrong number, from nondisjunction. Trisomy 21, XXY Klinefelter, X Turner.</p>
+ <p><b>Karyotype</b> shows number and big structure, not point mutations.</p></div>
+ <div class="box k"><h2>FRQ rules</h2>
+ <ul><li><b>Explain</b> = "because". <b>Identify</b> = just name it. <b>Justify</b> = their data + the rule.</li><li>Graph: labeled axes with <b>units</b>, even scale, x = changed, y = measured, plot all points, key.</li><li>Error bars (±2 SEM) <b>overlap → not significant</b>.</li><li>Never "accept" the null. Reject or fail to reject.</li><li>Sexual reproduction → variation → population can survive a changing environment.</li></ul></div>
+</div>
+</div>
+<div class="foot">AP Biology Unit 5 · study summary</div>
+</div>
+<script>
+(function(){let s='';const y=40;
+function lab(x,t,u){return T(x,84,t,8.5,700)+T(x,94,u,7.4);}
+s+=cell(40,y,32)+dup(28,32,26,'m')+dup(52,48,26,'p')+dup(50,26,14,'m')+dup(30,56,14,'p')+lab(40,'2n = 4','DNA copied');
+s+=arrow(76,y,92,y)+cell(130,y,32)+dup(120,34,28,'m','p')+dup(133,34,28,'p')+ctd(129,34,28,-13,'p','m')+dup(140,56,14,'m')+dup(150,56,14,'p')+lab(130,'Prophase I','crossing over');
+s+=arrow(166,y,182,y)+cell(220,y,32)+L(220,10,220,70,'dash')+dup(210,30,26,'m','p')+dup(230,30,26,'p')+dup(211,56,14,'p')+dup(229,56,14,'m')+lab(220,'Metaphase I','pairs, random sides');
+s+=arrow(256,y,272,y)+cell(314,y,40,30)+dup(290,32,26,'m','p')+dup(338,32,26,'p')+dup(291,56,14,'p')+dup(337,56,14,'m')+lab(314,'Anaphase I','HOMOLOGS split');
+s+=arrow(358,y,374,y)+cell(400,22,19)+dup(394,22,20,'m','p')+dup(408,22,11,'p')+cell(400,60,19)+dup(394,60,20,'p')+dup(408,60,11,'m')+lab(400,'n = 2','haploid now');
+s+=arrow(424,y,440,y)+cell(478,y,34,28)+ctd(460,32,22,0,'m')+ctd(496,32,22,0,'m','p')+ctd(460,54,11,0,'p')+ctd(496,54,11,0,'p')+lab(478,'Anaphase II','SISTERS split');
+s+=arrow(516,y,532,y);[['m',null,'p'],['m','p','p'],['p','m','m'],['p',null,'m']].forEach((q,i)=>{const cx=556+i*42;s+=cell(cx,y,18)+ctd(cx-5,y,20,0,q[0],q[1])+ctd(cx+7,y+3,10,0,q[2]);});
+s+=lab(619,'4 gametes, n = 2, all different','solid = mom, outline = dad');
+put('strip','0 4 760 94',s);})();
+(function(){let s='';
+s+=`<rect x="10" y="10" width="130" height="9" rx="4.5" class="m"/><rect x="10" y="26" width="130" height="9" rx="4.5" class="p"/>`;
+[[40,'A','a'],[110,'B','b']].forEach(g=>{s+=`<rect x="${g[0]-7}" y="7" width="14" height="14" rx="3" fill="#fff" stroke="#000"/>`+T(g[0],18,g[1],8.5,700)+`<rect x="${g[0]-7}" y="23" width="14" height="14" rx="3" fill="#fff" stroke="#000"/>`+T(g[0],34,g[2],8.5,700);});
+s+=arrow(148,22,164,22);[['AB',11,1],['ab',11,1],['Ab',7,0],['aB',7,0]].forEach((g,i)=>{const cx=180+i*26;s+=`<circle cx="${cx}" cy="22" r="${g[1]}" fill="${g[2]?'#000':'#fff'}" stroke="#000"/>`+T(cx,25,g[0],g[2]?8:6,700).replace('<text','<text fill="'+(g[2]?'#fff':'#000')+'"');});
+s+=T(193,44,'parental: many',7.2)+T(246,44,'recomb: few',7.2);
+put('lk','0 2 280 46',s);})();
+(function(){let s='';
+s+=fam(22,54,14,{s:'M',f:.5},{s:'F',f:.5},[{x:22,s:'F',f:1},{x:54,s:'M',f:0}],38)+T(38,72,'recessive',7.5,700);
+s+=fam(102,134,14,{s:'M',f:1},{s:'F',f:1},[{x:102,s:'M',f:1},{x:134,s:'F',f:0}],38)+T(118,72,'dominant',7.5,700);
+s+=fam(182,214,14,{s:'M',f:0},{s:'F',f:.5},[{x:182,s:'M',f:1},{x:214,s:'F',f:.5}],38)+T(198,72,'X-linked rec.',7.5,700);
+put('pd','0 0 240 76',s);})();
+</script>
+</div></div>
+<script>function fit(){var w=document.documentElement.clientWidth,pw=8.34*96+8;document.getElementById('wrap').style.zoom=w<pw?(w/pw):1;}fit();addEventListener('resize',fit);</script>
+</body></html>
